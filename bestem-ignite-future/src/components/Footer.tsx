@@ -8,14 +8,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* Logo and Description */}
           <div className="space-y-4">
-            <div className="flex items-center space-x-3">
-              <img 
-                src="/bestemicon.png" 
-                alt="BeSTEM Logo" 
-                className="h-10 w-10 object-contain bg-white rounded-lg p-1"
-              />
-              <span className="text-xl font-bold">BeSTEM Innovation Hub</span>
-            </div>
+            <img src="/bestemlogo.png" alt="BeSTEM Innovation Hub" className="h-20 w-auto bg-white rounded-xl p-3" />
             <p className="text-primary-foreground/80 leading-relaxed">
               Igniting curiosity, innovation & leadership through STEM education. Creating tomorrow's changemakers today.
             </p>

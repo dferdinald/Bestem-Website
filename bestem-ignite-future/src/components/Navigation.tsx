@@ -26,12 +26,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-16 md:h-[4.5rem]">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 hover:opacity-80 transition-opacity">
-            <img 
-              src="/bestemicon.png" 
-              alt="BeSTEM Logo" 
-              className="h-10 w-10 sm:h-12 sm:w-12 object-contain"
-            />
-            <span className="text-lg sm:text-2xl font-bold text-primary whitespace-nowrap">BeSTEM Innovation Hub</span>
+            <img src="/bestemlogo.png" alt="BeSTEM Innovation Hub" className="h-12 md:h-14 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}
