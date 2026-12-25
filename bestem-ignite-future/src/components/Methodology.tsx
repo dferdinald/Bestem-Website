@@ -128,13 +128,9 @@ const Methodology = () => {
                       alt={step.title}
                       className="w-full h-full object-cover min-h-[300px]"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-br from-black/60 to-black/30 flex items-center justify-center">
-                      <div className="text-center text-white">
-                        <div className="text-6xl font-bold mb-4 opacity-90">{step.step}</div>
-                        <div className="p-4 bg-white/20 backdrop-blur-sm rounded-full inline-block border-2 border-white/40">
-                          <step.icon className="w-12 h-12" />
-                        </div>
-                      </div>
+                    <div className="absolute left-4 bottom-4 flex items-center gap-3 rounded-full bg-black/55 backdrop-blur-sm border border-white/30 pl-5 pr-3 py-2 text-white">
+                      <span className="text-2xl font-bold">{step.step}</span>
+                      <step.icon className="w-6 h-6" />
                     </div>
                   </div>
                   
