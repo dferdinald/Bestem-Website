@@ -40,7 +40,7 @@ const Programs = () => {
       title: "AI & Machine Learning",
       description: "Explore artificial intelligence and build intelligent systems",
       icon: Brain,
-      image: "/WhatsApp Image 2025-10-08 at 21.34.44.jpeg",
+      image: "/photos/aiVr.jpg",
       highlights: ["AI Fundamentals", "Machine Learning", "Data Science Basics"],
       color: "primary"
     },
