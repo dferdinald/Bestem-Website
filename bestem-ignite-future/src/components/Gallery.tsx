@@ -7,9 +7,14 @@ const Gallery = () => {
 
   const galleryImages = [
     {
-      src: "/WhatsApp Image 2025-10-08 at 21.30.07.jpeg",
-      title: "Project demonstration",
-      description: "Pupils show a BeSTEM bin project on stage"
+      src: "/photos/lifeAtBestem.jpg",
+      title: "Life at BeSTEM",
+      description: "Pupils and their mBot robots in class"
+    },
+    {
+      src: "/photos/classCollage.jpg",
+      title: "Moments from class",
+      description: "Building, coding and learning together"
     },
     {
       src: "/WhatsApp Image 2025-10-08 at 21.30.08.jpeg",
@@ -35,11 +40,6 @@ const Gallery = () => {
       src: "/WhatsApp Image 2025-10-08 at 21.34.44 (1).jpeg",
       title: "Working as a team",
       description: "Three pupils test their circuit"
-    },
-    {
-      src: "/WhatsApp Image 2025-10-08 at 21.34.44.jpeg",
-      title: "Robot car",
-      description: "A robot car with sensors and a camera"
     },
     {
       src: "/photos/peiBuild.jpg",

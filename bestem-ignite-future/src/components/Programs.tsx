@@ -49,7 +49,7 @@ const Programs = () => {
       title: "Robotics & Engineering",
       description: "Practical problem-solving using modern tools and technologies",
       icon: Cog,
-      image: "/photos/ebmBuild.jpg",
+      image: "/photos/peiTeam.jpg",
       highlights: ["Robotics Design", "3D Printing", "Automation"],
       color: "success"
     },
