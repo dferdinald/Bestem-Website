@@ -9,7 +9,7 @@ const VisionPage = () => {
     <div className="min-h-screen">
       <Navigation />
       <main>
-        <PageHero title="Where we are going" text="The vision, mission and values behind every BeSTEM class." image="/photos/visionGroup.jpg" />
+        <PageHero title="Where we are going" text="The vision, mission and values behind every BeSTEM class." image="/pictures/vision header.jpg" />
         <Vision />
         <CoreValues />
       </main>

@@ -9,7 +9,7 @@ const ContactPage = () => {
     <div className="min-h-screen">
       <Navigation />
       <main>
-        <PageHero title="Talk to us" text="Partner your school, enrol a child or train your teachers." image="/photos/phoneWide.jpg" />
+        <PageHero title="Talk to us" text="Partner your school, enrol a child or train your teachers." image="/pictures/contact header.jpg" />
         <Contact />
         <ContactForm />
       </main>

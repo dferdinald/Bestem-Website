@@ -1,0 +1,10 @@
+How to change pictures on bestem.cc
+
+1. Open the project on GitHub.
+2. To swap one picture, open public/pictures, choose Add file then Upload files,
+   and upload your new picture with exactly the same name, for example coding card.jpg.
+3. To add to the swipe row in the gallery, open src/assets/gallery and upload any picture.
+   To remove one, open it and delete it.
+4. Press Commit changes. The site updates itself after a few minutes.
+
+Keep pictures under 1 MB so the site stays fast.

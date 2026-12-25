@@ -9,7 +9,7 @@ const GalleryPage = () => {
     <div className="min-h-screen">
       <Navigation />
       <main>
-        <PageHero title="BeSTEM in pictures" text="Moments from our classes, workshops and showcases." image="/WhatsApp Image 2025-10-08 at 21.34.44.jpeg" />
+        <PageHero title="BeSTEM in pictures" text="Moments from our classes, workshops and showcases." image="/pictures/gallery header.jpg" />
         <Gallery />
         <VideoShowcase />
       </main>

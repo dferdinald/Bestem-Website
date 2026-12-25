@@ -12,7 +12,7 @@ const Methodology = () => {
       icon: Lightbulb,
       color: "primary",
       activities: ["Problem identification workshops", "Brainstorming sessions", "Research and investigation"],
-      image: "/WhatsApp Image 2025-10-08 at 21.34.42.jpeg"
+      image: "/pictures/step 1.jpg"
     },
     {
       step: "02",
@@ -21,7 +21,7 @@ const Methodology = () => {
       icon: Brain,
       color: "innovation",
       activities: ["Design thinking workshops", "Prototype development", "Project planning sessions"],
-      image: "/photos/plan.jpg"
+      image: "/pictures/step 2.jpg"
     },
     {
       step: "03",
@@ -30,7 +30,7 @@ const Methodology = () => {
       icon: Cog,
       color: "accent",
       activities: ["3D printing and modeling", "Programming and coding", "Electronics and robotics"],
-      image: "/photos/boardBuild.jpg"
+      image: "/pictures/step 3.jpg"
     },
     {
       step: "04",
@@ -39,7 +39,7 @@ const Methodology = () => {
       icon: Target,
       color: "success",
       activities: ["Solution testing", "Peer feedback sessions", "Iterative improvements"],
-      image: "/WhatsApp Image 2025-10-08 at 21.34.44 (1).jpeg"
+      image: "/pictures/step 4.jpg"
     },
     {
       step: "05",
@@ -48,7 +48,7 @@ const Methodology = () => {
       icon: Users,
       color: "primary",
       activities: ["Community presentations", "Knowledge sharing", "Impact measurement"],
-      image: "/WhatsApp Image 2025-10-08 at 21.30.08.jpeg"
+      image: "/pictures/step 5.jpg"
     }
   ];
 

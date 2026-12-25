@@ -30,7 +30,7 @@ const VideoShowcase = () => {
             <div className="relative aspect-video bg-gradient-primary">
               <video 
                 className="w-full h-full object-cover"
-                poster="/photos/robotDrive.jpg"
+                poster="/pictures/video cover.jpg"
                 preload="none"
               >
                 <source src="/WhatsApp Video 2025-10-08 at 21.47.08.mp4" type="video/mp4" />

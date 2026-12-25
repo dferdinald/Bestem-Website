@@ -13,7 +13,7 @@ const Programs = () => {
       title: "STEM Foundations",
       description: "Hands-on introduction to critical STEM concepts through engaging projects",
       icon: BookOpen,
-      image: "/photos/peiWiring.jpg",
+      image: "/pictures/stem foundations card.jpg",
       highlights: ["Project-Based Learning", "Critical Thinking", "Scientific Method"],
       color: "primary"
     },
@@ -22,7 +22,7 @@ const Programs = () => {
       title: "Innovation Labs",
       description: "Creative design spaces where learners solve real-world problems",
       icon: Lightbulb,
-      image: "/photos/toolWall.jpg",
+      image: "/pictures/innovation labs card.jpg",
       highlights: ["Problem Solving", "Design Thinking", "Prototyping"],
       color: "accent"
     },
@@ -31,7 +31,7 @@ const Programs = () => {
       title: "Coding & Tech Skills",
       description: "Future-ready training in digital literacy and software creation",
       icon: Code,
-      image: "/photos/codingBoard.jpg",
+      image: "/pictures/coding card.jpg",
       highlights: ["Programming Languages", "Web Development", "App Creation"],
       color: "innovation"
     },
@@ -40,7 +40,7 @@ const Programs = () => {
       title: "AI & Machine Learning",
       description: "Explore artificial intelligence and build intelligent systems",
       icon: Brain,
-      image: "/photos/aiVr.jpg",
+      image: "/pictures/ai card.jpg",
       highlights: ["AI Fundamentals", "Machine Learning", "Data Science Basics"],
       color: "primary"
     },
@@ -49,7 +49,7 @@ const Programs = () => {
       title: "Robotics & Engineering",
       description: "Practical problem-solving using modern tools and technologies",
       icon: Cog,
-      image: "/photos/peiTeam.jpg",
+      image: "/pictures/robotics card.jpg",
       highlights: ["Robotics Design", "3D Printing", "Automation"],
       color: "success"
     },
@@ -58,7 +58,7 @@ const Programs = () => {
       title: "STEM Entrepreneurship",
       description: "Nurturing creativity, leadership, and business thinking in young innovators",
       icon: TrendingUp,
-      image: "/WhatsApp Image 2025-10-08 at 21.30.07.jpeg",
+      image: "/pictures/entrepreneurship card.jpg",
       highlights: ["Business Planning", "Leadership Skills", "Innovation Management"],
       color: "accent"
     }

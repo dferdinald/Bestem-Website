@@ -5,7 +5,7 @@ export const CODE_QUEST_URL = "https://bestem-code-quest.pages.dev/";
 const CodeQuest = () => (
   <section
     className="on-dark py-20 bg-cover bg-center"
-    style={{ backgroundImage: `linear-gradient(rgb(0 18 50 / .72), rgb(0 18 50 / .8)), url("/WhatsApp Image 2025-10-08 at 21.34.43.jpeg")` }}
+    style={{ backgroundImage: `linear-gradient(rgb(0 18 50 / .72), rgb(0 18 50 / .8)), url("/pictures/code quest.jpg")` }}
   >
     <div className="container mx-auto px-6 grid md:grid-cols-2 gap-6 text-white">
       <div className="glass rounded-2xl p-8 flex flex-col items-start gap-4">
