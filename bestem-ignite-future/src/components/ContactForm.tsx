@@ -308,9 +308,6 @@ Submitted: ${new Date().toLocaleString()}
             <Card className="bg-white shadow-card">
               <CardContent className="p-6">
                 <h3 className="text-lg font-bold mb-4 text-foreground">Office Hours</h3>
-                <p className="text-muted-foreground text-sm mb-4">
-                  Available Monday - Saturday, 8:00 AM - 8:00 PM for all inquiries.
-                </p>
                 <div className="text-sm text-muted-foreground space-y-1">
                   <div>Monday - Friday: 8 AM - 6 PM</div>
                   <div>Saturday: 8 AM - 8 PM</div>

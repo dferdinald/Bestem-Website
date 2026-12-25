@@ -125,8 +125,8 @@ All colors MUST be HSL.
     --muted: 210 40% 96%;
     --muted-foreground: 210 50% 45%;
 
-    --accent: 210 100% 80%;
-    --accent-foreground: 210 100% 20%;
+    --accent: 196 100% 49%; /* sky blue from the logo chip */
+    --accent-foreground: 218 100% 14%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
@@ -222,3 +222,11 @@ All colors MUST be HSL.
     @apply bg-background text-foreground;
   }
 }
+/* Frosted glass. .glass sits on photos and blue; .glass-nav is the top bar. */
+.glass { background: rgb(255 255 255 / .14); backdrop-filter: blur(16px) saturate(1.5); -webkit-backdrop-filter: blur(16px) saturate(1.5); border: 1px solid rgb(255 255 255 / .3); box-shadow: 0 12px 36px rgb(0 20 60 / .18); }
+.glass-nav { background: rgb(255 255 255 / .84); backdrop-filter: blur(16px) saturate(1.5); -webkit-backdrop-filter: blur(16px) saturate(1.5); border: 1px solid rgb(255 255 255 / .9); box-shadow: 0 8px 28px rgb(0 20 60 / .16); }
+.band-blue, main section.py-20.bg-primary { background: radial-gradient(circle at 85% 0%, rgb(0 184 248 / .45), transparent 45%), linear-gradient(135deg, #00276c, #004098 55%, #0066cc); }
+.band-soft, main section.py-20.bg-background, main section.py-20.bg-gradient-card, main section.py-20[class*="bg-muted"] { background: radial-gradient(circle at 10% 15%, rgb(0 102 204 / .22), transparent 36%), radial-gradient(circle at 90% 85%, rgb(0 184 248 / .28), transparent 40%), #eef4ff; }
+main section.py-20:not(.bg-primary) .bg-card, main section.py-20:not(.bg-primary) div.bg-white { background: rgb(255 255 255 / .62); backdrop-filter: blur(16px) saturate(1.4); -webkit-backdrop-filter: blur(16px) saturate(1.4); border: 1px solid rgb(255 255 255 / .95); }
+main h2::after { content: ""; display: block; width: 4.5rem; height: 4px; margin: .75rem auto 0; border-radius: 4px; background: linear-gradient(90deg, #00b8f8, #004098); }
+.on-dark h2::after { display: none; }

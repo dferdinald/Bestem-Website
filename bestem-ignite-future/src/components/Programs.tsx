@@ -101,8 +101,8 @@ const Programs = () => {
                 />
                 <div className="absolute inset-0 bg-black/30"></div>
                 <div className="absolute top-4 left-4">
-                  <div className={`p-3 rounded-lg bg-${program.color}/20 border border-${program.color}/30`}>
-                    <program.icon className={`w-6 h-6 text-${program.color}`} />
+                  <div className="p-3 rounded-lg bg-white/90">
+                    <program.icon className="w-6 h-6 text-primary" />
                   </div>
                 </div>
               </div>
@@ -128,9 +128,9 @@ const Programs = () => {
                   <Button 
                     variant="outline" 
                     className="w-full group-hover:bg-primary group-hover:text-primary-foreground transition-all"
-                    onClick={() => navigate(`/programs?program=${program.id}`)}
+                    onClick={() => navigate('/contact#get-in-touch')}
                   >
-                    Learn More
+                    Ask about this
                   </Button>
                 </div>
               </CardContent>
