@@ -99,13 +99,13 @@ export const generateBrochurePDF = async () => {
       price: 'GHS 1,600'
     },
     {
-      name: 'Engineering & Robotics',
+      name: 'Robotics & Engineering',
       description: 'Practical problem-solving using modern tools and technologies',
       highlights: ['Robotics Design', '3D Printing', 'Automation'],
       price: 'GHS 1,500'
     },
     {
-      name: 'Entrepreneurship in STEM',
+      name: 'STEM Entrepreneurship',
       description: 'Nurturing creativity, leadership, and business thinking',
       highlights: ['Business Planning', 'Leadership Skills', 'Innovation'],
       price: 'GHS 1,200'

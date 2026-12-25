@@ -72,7 +72,7 @@ const Statistics = () => {
       suffix: "+",
       label: "Students Empowered",
       description: "Young minds transformed through hands-on STEM education",
-      color: "primary"
+      color: "accent"
     },
     {
       icon: GraduationCap,
@@ -80,7 +80,7 @@ const Statistics = () => {
       suffix: "+",
       label: "Programmes Offered",
       description: "Comprehensive STEM programmes from basics to advanced innovation",
-      color: "innovation"
+      color: "accent"
     },
     {
       icon: Building,
@@ -88,7 +88,7 @@ const Statistics = () => {
       suffix: "+",
       label: "School Partnerships",
       description: "Collaborating with institutions to expand STEM access",
-      color: "success"
+      color: "accent"
     }
   ];
 
@@ -152,7 +152,7 @@ const Statistics = () => {
                     isVisible ? 'animate-bounce-in' : 'scale-0'
                   } ${hoveredCard === index ? 'animate-bounce-in scale-110' : ''}`}
                   style={{ animationDelay: `${index * 200 + 300}ms` }}>
-                    <stat.icon className={`w-8 h-8 text-${stat.color === 'primary' ? 'white' : stat.color} transition-all duration-300 ${
+                    <stat.icon className={`w-8 h-8 text-${stat.color} transition-all duration-300 ${
                       hoveredCard === index ? 'scale-110' : ''
                     }`} />
                   </div>

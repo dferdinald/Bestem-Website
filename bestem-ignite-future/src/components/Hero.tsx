@@ -46,13 +46,13 @@ const Hero = () => {
             </div>
             
             <div className="flex flex-col items-center p-6 bg-white/10 backdrop-blur-sm rounded-lg border border-white/20 hover:bg-white/20 transition-all duration-300">
-              <Rocket className="w-12 h-12 mb-4 text-innovation" />
+              <Rocket className="w-12 h-12 mb-4 text-accent" />
               <h3 className="text-xl font-semibold mb-2">Innovation & Entrepreneurship</h3>
               <p className="text-sm opacity-90">Building tomorrow's leaders and changemakers</p>
             </div>
             
             <div className="flex flex-col items-center p-6 bg-white/10 backdrop-blur-sm rounded-lg border border-white/20 hover:bg-white/20 transition-all duration-300">
-              <Users className="w-12 h-12 mb-4 text-success" />
+              <Users className="w-12 h-12 mb-4 text-accent" />
               <h3 className="text-xl font-semibold mb-2">Future-Ready Skills</h3>
               <p className="text-sm opacity-90">Preparing learners for a fast-changing world</p>
             </div>

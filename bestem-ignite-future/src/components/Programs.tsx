@@ -54,7 +54,7 @@ const Programs = () => {
     },
     {
       id: "robotics-engineering",
-      title: "Engineering & Robotics",
+      title: "Robotics & Engineering",
       description: "Practical problem-solving using modern tools and technologies",
       icon: Cog,
       image: roboticsLabImage,
@@ -63,7 +63,7 @@ const Programs = () => {
     },
     {
       id: "entrepreneurship",
-      title: "Entrepreneurship in STEM",
+      title: "STEM Entrepreneurship",
       description: "Nurturing creativity, leadership, and business thinking in young innovators",
       icon: TrendingUp,
       image: presentationImage,

@@ -9,7 +9,7 @@ const StrategicGoals = () => {
       target: "Reach 5,000+ students by 2027",
       description: "Make quality STEM education accessible to students across Ghana and West Africa",
       icon: Users,
-      color: "primary",
+      color: "accent",
       progress: 20,
       milestones: ["Mobile labs in 20 communities", "Online programme launch", "Scholarship fund expansion"]
     },
@@ -18,7 +18,7 @@ const StrategicGoals = () => {
       target: "50+ student innovations annually",
       description: "Foster breakthrough innovations that solve real-world problems",
       icon: Rocket,
-      color: "innovation",
+      color: "accent",
       progress: 35,
       milestones: ["Innovation incubator", "Patent support programme", "Industry partnerships"]
     },
@@ -36,7 +36,7 @@ const StrategicGoals = () => {
       target: "10 innovation hubs by 2030",
       description: "Establish state-of-the-art facilities across multiple regions",
       icon: Building,
-      color: "success",
+      color: "accent",
       progress: 15,
       milestones: ["Second campus opening", "Regional expansion", "Equipment upgrades"]
     }
