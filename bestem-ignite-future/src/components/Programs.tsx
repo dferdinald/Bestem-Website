@@ -31,7 +31,7 @@ const Programs = () => {
       title: "Coding & Tech Skills",
       description: "Future-ready training in digital literacy and software creation",
       icon: Code,
-      image: "/WhatsApp Image 2025-10-08 at 21.34.43 (1).jpeg",
+      image: "/photos/codingBoard.jpg",
       highlights: ["Programming Languages", "Web Development", "App Creation"],
       color: "innovation"
     },

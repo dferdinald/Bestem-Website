@@ -30,7 +30,7 @@ const Methodology = () => {
       icon: Cog,
       color: "accent",
       activities: ["3D printing and modeling", "Programming and coding", "Electronics and robotics"],
-      image: "/photos/peiBuild.jpg"
+      image: "/photos/boardBuild.jpg"
     },
     {
       step: "04",

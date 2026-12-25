@@ -42,9 +42,9 @@ const Gallery = () => {
       description: "Three pupils test their circuit"
     },
     {
-      src: "/photos/peiBuild.jpg",
-      title: "Perfect End International",
-      description: "Pupils assemble a robot"
+      src: "/photos/phoneTile.jpg",
+      title: "Digital creativity",
+      description: "Creating and sharing with everyday technology"
     },
     {
       src: "/photos/ebmHands.jpg",
