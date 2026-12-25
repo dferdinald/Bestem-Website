@@ -197,32 +197,6 @@ const Methodology = () => {
           </div>
         </div>
 
-        {/* Research & Evidence */}
-        <div className="bg-gradient-card p-8 rounded-2xl">
-          <div className="text-center mb-8">
-            <h3 className="text-2xl font-bold mb-4 text-foreground">
-              Evidence-Based Approach
-            </h3>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Our methodology is backed by extensive research and continuously refined based on student outcomes and feedback.
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            <div className="text-center">
-              <div className="text-3xl font-bold text-primary mb-2">95%</div>
-              <div className="text-muted-foreground">Student Engagement Rate</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-primary mb-2">87%</div>
-              <div className="text-muted-foreground">Skill Improvement</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-primary mb-2">92%</div>
-              <div className="text-muted-foreground">Parent Satisfaction</div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );

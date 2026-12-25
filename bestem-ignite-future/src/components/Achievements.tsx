@@ -139,10 +139,6 @@ const Achievements = () => {
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
             Recognition & <span className="text-primary">Excellence</span>
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Our commitment to excellence in STEM education has been recognised by leading organisations 
-            worldwide, and our students continue to achieve remarkable success.
-          </p>
         </div>
 
         {/* Awards & Recognition */}
@@ -248,20 +244,6 @@ const Achievements = () => {
           </div>
         </div>
 
-        {/* Impact Statistics */}
-        <div className="bg-gradient-primary p-8 rounded-2xl text-white text-center">
-          <h3 className="text-2xl font-bold mb-8">Our Impact in Numbers</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
-            <div>
-              <div className="text-4xl font-bold text-accent mb-2">500+</div>
-              <div className="text-white/90">Students Impacted</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-accent mb-2">10+</div>
-              <div className="text-white/90">International Partnerships</div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );

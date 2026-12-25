@@ -81,18 +81,6 @@ const StrategicGoals = () => {
                 
                 <p className="text-white/90 mb-6 leading-relaxed">{goal.description}</p>
                 
-                <div className="mb-6">
-                  <div className="flex justify-between items-center mb-2">
-                    <span className="text-sm text-white/80">Progress</span>
-                    <span className="text-sm text-accent font-semibold">{goal.progress}%</span>
-                  </div>
-                  <div className="w-full bg-white/20 rounded-full h-2">
-                    <div 
-                      className={`bg-${goal.color} h-2 rounded-full transition-all duration-300`}
-                      style={{ width: `${goal.progress}%` }}
-                    ></div>
-                  </div>
-                </div>
                 
                 <div>
                   <h4 className="font-semibold text-white mb-3">Key Milestones:</h4>

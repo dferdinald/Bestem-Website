@@ -5,9 +5,7 @@ import CallToAction from "@/components/CallToAction";
 import Programs from "@/components/Programs";
 import Vision from "@/components/Vision";
 import Footer from "@/components/Footer";
-import Testimonials from "@/components/Testimonials";
 import Statistics from "@/components/Statistics";
-import FeaturedNews from "@/components/FeaturedNews";
 
 const Index = () => {
   return (
@@ -29,14 +27,8 @@ const Index = () => {
         <section id="statistics">
           <Statistics />
         </section>
-        <section id="testimonials">
-          <Testimonials />
-        </section>
         <section id="vision">
           <Vision />
-        </section>
-        <section id="news">
-          <FeaturedNews />
         </section>
       </main>
       <Footer />

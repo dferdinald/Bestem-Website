@@ -5,7 +5,6 @@ import CoreValues from "@/components/CoreValues";
 import StrategicGoals from "@/components/StrategicGoals";
 import CommunityImpact from "@/components/CommunityImpact";
 // import Partnerships from "@/components/Partnerships";
-import FutureRoadmap from "@/components/FutureRoadmap";
 
 const VisionPage = () => {
   return (
@@ -17,7 +16,6 @@ const VisionPage = () => {
         <StrategicGoals />
         <CommunityImpact />
         {/* <Partnerships /> */}
-        <FutureRoadmap />
       </main>
       <Footer />
     </div>

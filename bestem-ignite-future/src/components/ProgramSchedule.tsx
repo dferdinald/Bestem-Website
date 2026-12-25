@@ -87,9 +87,6 @@ const ProgramSchedule = () => {
                           <Calendar className="w-4 h-4 text-primary" />
                           <span className="font-semibold">{session.day}</span>
                         </div>
-                        <Badge variant="secondary" className="text-xs">
-                          {session.spots}
-                        </Badge>
                       </div>
                       <div className="flex items-center space-x-4 text-sm text-muted-foreground">
                         <div className="flex items-center space-x-1">
