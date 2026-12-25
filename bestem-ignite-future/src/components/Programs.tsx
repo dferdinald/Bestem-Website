@@ -22,7 +22,7 @@ const Programs = () => {
       title: "Innovation Labs",
       description: "Creative design spaces where learners solve real-world problems",
       icon: Lightbulb,
-      image: "/photos/peiRoom.jpg",
+      image: "/photos/toolWall.jpg",
       highlights: ["Problem Solving", "Design Thinking", "Prototyping"],
       color: "accent"
     },
