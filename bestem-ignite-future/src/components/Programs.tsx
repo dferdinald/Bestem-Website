@@ -13,7 +13,7 @@ const Programs = () => {
       title: "STEM Foundations",
       description: "Hands-on introduction to critical STEM concepts through engaging projects",
       icon: BookOpen,
-      image: "/photos/peiMotors.jpg",
+      image: "/photos/peiWiring.jpg",
       highlights: ["Project-Based Learning", "Critical Thinking", "Scientific Method"],
       color: "primary"
     },
