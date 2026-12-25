@@ -21,7 +21,7 @@ const Methodology = () => {
       icon: Brain,
       color: "innovation",
       activities: ["Design thinking workshops", "Prototype development", "Project planning sessions"],
-      image: "/photos/ebmPlan.jpg"
+      image: "/photos/plan.jpg"
     },
     {
       step: "03",

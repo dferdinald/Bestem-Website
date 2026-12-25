@@ -47,7 +47,7 @@ const Gallery = () => {
       description: "Pupils assemble a robot"
     },
     {
-      src: "/photos/ebmBuild.jpg",
+      src: "/photos/ebmHands.jpg",
       title: "Early Bloomers Montessori",
       description: "Building an mBot with an instructor"
     }
