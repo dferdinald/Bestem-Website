@@ -2,11 +2,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Brain, Target, Users, Lightbulb, Cog, TrendingUp, CheckCircle } from "lucide-react";
-import classroomImage from "@/assets/gallery-classroom.jpg";
-import codingImage from "@/assets/gallery-coding.jpg";
-import roboticsImage from "@/assets/robotics-lab.jpg";
-import experimentsImage from "@/assets/gallery-experiments.jpg";
-import presentationImage from "@/assets/gallery-presentation.jpg";
 
 const Methodology = () => {
   const methodologySteps = [
@@ -17,7 +12,7 @@ const Methodology = () => {
       icon: Lightbulb,
       color: "primary",
       activities: ["Problem identification workshops", "Brainstorming sessions", "Research and investigation"],
-      image: classroomImage
+      image: "/WhatsApp Image 2025-10-08 at 21.34.42.jpeg"
     },
     {
       step: "02",
@@ -26,7 +21,7 @@ const Methodology = () => {
       icon: Brain,
       color: "innovation",
       activities: ["Design thinking workshops", "Prototype development", "Project planning sessions"],
-      image: codingImage
+      image: "/photos/ebmPlan.jpg"
     },
     {
       step: "03",
@@ -35,7 +30,7 @@ const Methodology = () => {
       icon: Cog,
       color: "accent",
       activities: ["3D printing and modeling", "Programming and coding", "Electronics and robotics"],
-      image: roboticsImage
+      image: "/photos/peiBuild.jpg"
     },
     {
       step: "04",
@@ -44,7 +39,7 @@ const Methodology = () => {
       icon: Target,
       color: "success",
       activities: ["Solution testing", "Peer feedback sessions", "Iterative improvements"],
-      image: experimentsImage
+      image: "/WhatsApp Image 2025-10-08 at 21.34.44 (1).jpeg"
     },
     {
       step: "05",
@@ -53,7 +48,7 @@ const Methodology = () => {
       icon: Users,
       color: "primary",
       activities: ["Community presentations", "Knowledge sharing", "Impact measurement"],
-      image: presentationImage
+      image: "/WhatsApp Image 2025-10-08 at 21.30.08.jpeg"
     }
   ];
 

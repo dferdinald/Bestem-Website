@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import Services from "./Services";
-import heroImage from "@/assets/hero-image.jpg";
+
+const heroImage = "/WhatsApp Image 2025-10-08 at 21.34.42.jpeg";
 
 const Hero = () => (
   <header

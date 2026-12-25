@@ -3,14 +3,6 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { BookOpen, Lightbulb, Code, Cog, TrendingUp, Brain } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import innovationLabImage from "@/assets/innovation-lab.jpg";
-import codingStudentsImage from "@/assets/coding-students.jpg";
-import roboticsLabImage from "@/assets/robotics-lab.jpg";
-import classroomImage from "@/assets/gallery-classroom.jpg";
-import experimentsImage from "@/assets/gallery-experiments.jpg";
-import workshopImage from "@/assets/gallery-workshop.jpg";
-import codingImage from "@/assets/gallery-coding.jpg";
-import presentationImage from "@/assets/gallery-presentation.jpg";
 
 const Programs = () => {
   const navigate = useNavigate();
@@ -21,7 +13,7 @@ const Programs = () => {
       title: "STEM Foundations",
       description: "Hands-on introduction to critical STEM concepts through engaging projects",
       icon: BookOpen,
-      image: classroomImage,
+      image: "/photos/peiMotors.jpg",
       highlights: ["Project-Based Learning", "Critical Thinking", "Scientific Method"],
       color: "primary"
     },
@@ -30,7 +22,7 @@ const Programs = () => {
       title: "Innovation Labs",
       description: "Creative design spaces where learners solve real-world problems",
       icon: Lightbulb,
-      image: innovationLabImage,
+      image: "/photos/peiRoom.jpg",
       highlights: ["Problem Solving", "Design Thinking", "Prototyping"],
       color: "accent"
     },
@@ -39,7 +31,7 @@ const Programs = () => {
       title: "Coding & Tech Skills",
       description: "Future-ready training in digital literacy and software creation",
       icon: Code,
-      image: codingImage,
+      image: "/WhatsApp Image 2025-10-08 at 21.34.43 (1).jpeg",
       highlights: ["Programming Languages", "Web Development", "App Creation"],
       color: "innovation"
     },
@@ -48,7 +40,7 @@ const Programs = () => {
       title: "AI & Machine Learning",
       description: "Explore artificial intelligence and build intelligent systems",
       icon: Brain,
-      image: codingStudentsImage,
+      image: "/WhatsApp Image 2025-10-08 at 21.34.44.jpeg",
       highlights: ["AI Fundamentals", "Machine Learning", "Data Science Basics"],
       color: "primary"
     },
@@ -57,7 +49,7 @@ const Programs = () => {
       title: "Robotics & Engineering",
       description: "Practical problem-solving using modern tools and technologies",
       icon: Cog,
-      image: roboticsLabImage,
+      image: "/photos/ebmBuild.jpg",
       highlights: ["Robotics Design", "3D Printing", "Automation"],
       color: "success"
     },
@@ -66,7 +58,7 @@ const Programs = () => {
       title: "STEM Entrepreneurship",
       description: "Nurturing creativity, leadership, and business thinking in young innovators",
       icon: TrendingUp,
-      image: presentationImage,
+      image: "/WhatsApp Image 2025-10-08 at 21.30.07.jpeg",
       highlights: ["Business Planning", "Leadership Skills", "Innovation Management"],
       color: "accent"
     }

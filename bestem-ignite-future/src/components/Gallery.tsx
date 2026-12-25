@@ -8,38 +8,48 @@ const Gallery = () => {
   const galleryImages = [
     {
       src: "/WhatsApp Image 2025-10-08 at 21.30.07.jpeg",
-      title: "BeSTEM in Action",
-      description: "Capturing moments of learning and discovery at BeSTEM Innovation Hub"
+      title: "Project demonstration",
+      description: "Pupils show a BeSTEM bin project on stage"
     },
     {
       src: "/WhatsApp Image 2025-10-08 at 21.30.08.jpeg",
-      title: "Hands-on Learning",
-      description: "Students engaging with technology and innovation"
+      title: "Presenting on stage",
+      description: "A pupil explains the team's robot to an audience"
     },
     {
       src: "/WhatsApp Image 2025-10-08 at 21.34.42.jpeg",
-      title: "Innovation Lab",
-      description: "Our students exploring STEM concepts through practical projects"
+      title: "In class",
+      description: "Hands up during a BeSTEM lesson"
     },
     {
       src: "/WhatsApp Image 2025-10-08 at 21.34.43 (1).jpeg",
-      title: "STEM Workshop",
-      description: "Building robots and electronics projects in our innovation lab"
+      title: "Coding an Arduino",
+      description: "Pupils work together on a laptop and circuit board"
     },
     {
       src: "/WhatsApp Image 2025-10-08 at 21.34.43.jpeg",
-      title: "Creative Learning",
-      description: "Students working on exciting STEM projects"
+      title: "Wiring a circuit",
+      description: "A pupil connects wires on a breadboard"
     },
     {
       src: "/WhatsApp Image 2025-10-08 at 21.34.44 (1).jpeg",
-      title: "Team Collaboration",
-      description: "Learning together and building the future"
+      title: "Working as a team",
+      description: "Three pupils test their circuit"
     },
     {
       src: "/WhatsApp Image 2025-10-08 at 21.34.44.jpeg",
-      title: "Innovation Showcase",
-      description: "Celebrating our students' achievements and creativity"
+      title: "Robot car",
+      description: "A robot car with sensors and a camera"
+    },
+    {
+      src: "/photos/peiBuild.jpg",
+      title: "Perfect End International",
+      description: "Pupils assemble a robot"
+    },
+    {
+      src: "/photos/ebmBuild.jpg",
+      title: "Early Bloomers Montessori",
+      description: "Building an mBot with an instructor"
     }
   ];
 
