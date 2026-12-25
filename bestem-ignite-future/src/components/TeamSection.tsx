@@ -19,7 +19,7 @@ const TeamSection = () => {
     },
     {
       name: "Akosua Mensah",
-      role: "Head of Programs",
+      role: "Head of Programmes",
       education: "MSc Computer Science, University of Ghana",
       experience: "10+ years in tech education",
       specialization: "Robotics, Programming, AI",
@@ -148,7 +148,7 @@ const TeamSection = () => {
                 </p>
                 
                 <div className="mb-4">
-                  <p className="text-xs font-semibold text-foreground mb-2">Specialization:</p>
+                  <p className="text-xs font-semibold text-foreground mb-2">Specialisation:</p>
                   <p className="text-xs text-muted-foreground">{member.specialization}</p>
                 </div>
                 

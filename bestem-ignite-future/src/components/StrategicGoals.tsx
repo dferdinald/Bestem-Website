@@ -11,7 +11,7 @@ const StrategicGoals = () => {
       icon: Users,
       color: "primary",
       progress: 20,
-      milestones: ["Mobile labs in 20 communities", "Online program launch", "Scholarship fund expansion"]
+      milestones: ["Mobile labs in 20 communities", "Online programme launch", "Scholarship fund expansion"]
     },
     {
       title: "Innovation Excellence",
@@ -20,11 +20,11 @@ const StrategicGoals = () => {
       icon: Rocket,
       color: "innovation",
       progress: 35,
-      milestones: ["Innovation incubator", "Patent support program", "Industry partnerships"]
+      milestones: ["Innovation incubator", "Patent support programme", "Industry partnerships"]
     },
     {
       title: "Global Recognition",
-      target: "Top 10 STEM programs in Africa",
+      target: "Top 10 STEM programmes in Africa",
       description: "Achieve continental recognition for educational excellence and impact",
       icon: Award,
       color: "accent",

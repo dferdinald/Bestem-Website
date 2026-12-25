@@ -13,7 +13,7 @@ const Navigation = () => {
   const navItems = [
     { name: "Home", href: "/" },
     { name: "About", href: "/about" },
-    { name: "Programs", href: "/programs" },
+    { name: "Programmes", href: "/programs" },
     { name: "Vision", href: "/vision" },
     { name: "Gallery", href: "/gallery" },
     { name: "Contact", href: "/contact" },
@@ -26,11 +26,11 @@ const Navigation = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 hover:opacity-80 transition-opacity">
             <img 
-              src="/BeSTEM_logo-removebg-preview.png" 
+              src="/bestemicon.png" 
               alt="BeSTEM Logo" 
-              className="h-12 w-12 object-contain"
+              className="h-10 w-10 sm:h-12 sm:w-12 object-contain"
             />
-            <span className="text-2xl font-bold text-primary whitespace-nowrap">BeSTEM Innovation Hub</span>
+            <span className="text-lg sm:text-2xl font-bold text-primary whitespace-nowrap">BeSTEM Innovation Hub</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -71,6 +71,8 @@ const Navigation = () => {
             <Button
               variant="ghost"
               size="icon"
+              aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={isMenuOpen}
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="hover:bg-primary/10"
             >

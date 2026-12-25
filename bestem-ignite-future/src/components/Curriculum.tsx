@@ -118,7 +118,7 @@ const Curriculum = () => {
             <CardContent className="p-6">
               <Award className="w-12 h-12 text-accent mx-auto mb-4" />
               <h3 className="text-xl font-bold mb-2">Certification</h3>
-              <p className="text-muted-foreground">Industry-recognized certificates upon completion</p>
+              <p className="text-muted-foreground">Industry-recognised certificates upon completion</p>
             </CardContent>
           </Card>
         </div>

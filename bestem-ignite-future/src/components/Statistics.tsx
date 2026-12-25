@@ -78,8 +78,8 @@ const Statistics = () => {
       icon: GraduationCap,
       number: 5,
       suffix: "+",
-      label: "Programs Offered",
-      description: "Comprehensive STEM programs from basics to advanced innovation",
+      label: "Programmes Offered",
+      description: "Comprehensive STEM programmes from basics to advanced innovation",
       color: "innovation"
     },
     {
@@ -139,7 +139,7 @@ const Statistics = () => {
           {stats.map((stat, index) => (
             <Card
               key={`${stat.label}-${index}`}
-              className={`bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 transition-all duration-300 hover:-translate-y-2 cursor-pointer ${
+              className={`bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 transition-all duration-300 hover:-translate-y-2 ${
                 isVisible ? 'animate-fade-in-up' : 'opacity-0'
               } ${hoveredCard === index ? 'animate-pulse-glow' : ''}`}
               style={{ animationDelay: `${index * 200}ms` }}
@@ -164,7 +164,6 @@ const Statistics = () => {
                       suffix={stat.suffix}
                       duration={1500}
                       isVisible={isVisible}
-                      triggerAnimation={hoveredCard === index}
                     />
                   </div>
                   <h3 className="text-xl font-semibold">{stat.label}</h3>

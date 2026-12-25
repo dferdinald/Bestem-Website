@@ -7,7 +7,7 @@ const Hero = () => {
   const navigate = useNavigate();
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-20">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-28 pb-20">
       {/* Background image */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -19,7 +19,7 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 text-center text-white">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-float">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold mb-6">
             Igniting Curiosity, Innovation & Leadership Through 
             <span className="text-accent"> STEM</span>
           </h1>
@@ -33,7 +33,7 @@ const Hero = () => {
               Start Your Journey <ArrowRight className="ml-2" />
             </Button>
             <Button variant="outline" size="lg" className="text-lg px-8 py-4 bg-white/10 text-white border-white/30 hover:bg-white hover:text-primary" onClick={() => navigate('/programs')}>
-              Explore Programs
+              Explore Programmes
             </Button>
           </div>
           

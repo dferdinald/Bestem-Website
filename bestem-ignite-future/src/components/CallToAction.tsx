@@ -11,7 +11,7 @@ const CallToAction = () => {
         <div className="text-center bg-primary p-8 rounded-2xl text-white">
           <h3 className="text-2xl font-bold mb-4">Ready to Start Your STEM Journey?</h3>
           <p className="text-lg mb-6 opacity-90">
-            Every program is project-driven, ensuring learners leave not just with knowledge — but with real skills and confidence.
+            Every programme is project-driven, ensuring learners leave not just with knowledge — but with real skills and confidence.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
@@ -20,7 +20,7 @@ const CallToAction = () => {
               className="bg-white text-primary hover:bg-white/90"
               onClick={() => setIsRegistrationOpen(true)}
             >
-              Enroll Now
+              Enrol Now
             </Button>
           </div>
         </div>

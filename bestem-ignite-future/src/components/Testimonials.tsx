@@ -55,7 +55,7 @@ const Testimonials = () => {
     {
       name: "Mr. Joseph Nkrumah",
       role: "Parent & Engineer",
-      program: "Multiple Programs",
+      program: "Multiple Programmes",
       content: "As an engineer myself, I'm impressed by BeSTEM's curriculum. My son is learning concepts I didn't encounter until university. The quality of education here is world-class.",
       rating: 5,
       image: "/placeholder.svg"

@@ -86,7 +86,7 @@ const Gallery = () => {
               onClick={() => openModal(index)}
             >
               <div className="aspect-video overflow-hidden">
-                <img
+                <img loading="lazy"
                   src={image.src}
                   alt={image.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
@@ -138,7 +138,7 @@ const Gallery = () => {
               </Button>
 
               {/* Image */}
-              <img
+              <img loading="lazy"
                 src={galleryImages[selectedImage].src}
                 alt={galleryImages[selectedImage].title}
                 className="max-w-full max-h-full object-contain rounded-lg"

@@ -77,13 +77,13 @@ const Programs = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <Badge variant="outline" className="mb-4 text-primary border-primary">
-            Our Programs
+            Our Programmes
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
             We Design <span className="text-primary">Experiences</span>, Not Classes
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Every program at BeSTEM is structured to inspire, challenge, and prepare learners for the future through project-driven learning.
+            Every programme at BeSTEM is structured to inspire, challenge, and prepare learners for the future through project-driven learning.
           </p>
         </div>
 
@@ -94,7 +94,7 @@ const Programs = () => {
               className="group hover:shadow-primary transition-all duration-300 hover:-translate-y-2 overflow-hidden bg-white"
             >
               <div className="relative h-48 overflow-hidden">
-                <img 
+                <img loading="lazy" 
                   src={program.image} 
                   alt={program.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"

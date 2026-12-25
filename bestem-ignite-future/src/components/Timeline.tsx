@@ -10,7 +10,7 @@ const Timeline = () => {
       description: "Bright Selorm Dumevi founded BeSTEM Innovation Hub with a vision to transform STEM education in Ghana through hands-on learning.",
       icon: Lightbulb,
       color: "primary",
-      achievements: ["Founded by Bright Selorm Dumevi", "First pilot program with 25 students"]
+      achievements: ["Founded by Bright Selorm Dumevi", "First pilot programme with 25 students"]
     },
     {
       year: "2020",
@@ -18,12 +18,12 @@ const Timeline = () => {
       description: "Opened our first state-of-the-art innovation lab in Accra, equipped with 3D printers, robotics kits, and programming stations.",
       icon: Building,
       color: "innovation",
-      achievements: ["1,000 sq ft innovation lab", "Served 150+ students", "5 core programs launched"]
+      achievements: ["1,000 sq ft innovation lab", "Served 150+ students", "5 core programmes launched"]
     },
     {
       year: "2021",
       title: "Community Expansion",
-      description: "Expanded outreach programs to underserved communities, bringing STEM education directly to students who needed it most.",
+      description: "Expanded outreach programmes to underserved communities, bringing STEM education directly to students who needed it most.",
       icon: Users,
       color: "success",
       achievements: ["Reached 10 communities", "Mobile STEM lab launched", "300+ students impacted"]
@@ -39,10 +39,10 @@ const Timeline = () => {
     {
       year: "2023",
       title: "International Partnerships",
-      description: "Formed strategic partnerships with international organizations and launched our first exchange program.",
+      description: "Formed strategic partnerships with international organisations and launched our first exchange programme.",
       icon: Globe,
       color: "primary",
-      achievements: ["UNESCO partnership", "MIT collaboration", "International exchange program"]
+      achievements: ["UNESCO partnership", "MIT collaboration", "International exchange programme"]
     },
     {
       year: "2024",
@@ -50,7 +50,7 @@ const Timeline = () => {
       description: "Launched our largest expansion yet, opening new facilities and reaching our goal of 1000+ students annually.",
       icon: Rocket,
       color: "innovation",
-      achievements: ["Second campus opened", "1000+ students milestone", "5 programs offered"]
+      achievements: ["Second campus opened", "1000+ students milestone", "5 programmes offered"]
     }
   ];
 

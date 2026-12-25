@@ -137,7 +137,7 @@ Child ${index + 1}:
       console.error('EmailJS Error:', error);
       toast({
         title: "Submission Failed",
-        description: "Something went wrong. Please try again or contact us directly.",
+        description: "Something went wrong. Please try again, or call +233 53 048 6661 to register.",
         variant: "destructive"
       });
     } finally {
@@ -151,9 +151,9 @@ Child ${index + 1}:
         {!showSuccess ? (
           <>
             <DialogHeader>
-              <DialogTitle className="text-2xl font-bold text-primary">Enroll Your Child(ren)</DialogTitle>
+              <DialogTitle className="text-2xl font-bold text-primary">Enrol Your Child(ren)</DialogTitle>
               <DialogDescription>
-                Fill out the form below to register your child(ren) aged 5+. We'll contact you within 24 hours to discuss enrollment.
+                Fill out the form below to register your child(ren) aged 5+. We'll contact you within 24 hours to discuss enrolment.
               </DialogDescription>
             </DialogHeader>
 
@@ -280,22 +280,23 @@ Child ${index + 1}:
                     <div className="space-y-4 mt-4">
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div className="space-y-2">
-                          <Label htmlFor={`program-${child.id}`}>Program *</Label>
+                          <Label htmlFor={`program-${child.id}`}>Programme *</Label>
                           <Select 
                             onValueChange={(value) => handleChildChange(child.id, "program", value)} 
                             value={child.program}
                             required
                           >
                             <SelectTrigger id={`program-${child.id}`}>
-                              <SelectValue placeholder="Select program" />
+                              <SelectValue placeholder="Select programme" />
                             </SelectTrigger>
                             <SelectContent>
                               <SelectItem value="STEM Foundations">STEM Foundations</SelectItem>
                               <SelectItem value="Innovation Labs">Innovation Labs</SelectItem>
                               <SelectItem value="Coding & Tech Skills">Coding & Tech</SelectItem>
                               <SelectItem value="AI & Machine Learning">AI & Machine Learning</SelectItem>
-                              <SelectItem value="Engineering & Robotics">Engineering & Robotics</SelectItem>
-                              <SelectItem value="Entrepreneurship">Entrepreneurship</SelectItem>
+                              <SelectItem value="Robotics & Engineering">Robotics & Engineering</SelectItem>
+                              <SelectItem value="Advanced Programming">Advanced Programming</SelectItem>
+                          <SelectItem value="STEM Entrepreneurship">STEM Entrepreneurship</SelectItem>
                               <SelectItem value="Not Sure">Not Sure</SelectItem>
                             </SelectContent>
                           </Select>
@@ -331,6 +332,7 @@ Child ${index + 1}:
                           </SelectTrigger>
                           <SelectContent>
                             <SelectItem value="9:00 AM - 12:00 PM">9:00 AM - 12:00 PM</SelectItem>
+                            <SelectItem value="9:00 AM - 1:00 PM">9:00 AM - 1:00 PM</SelectItem>
                             <SelectItem value="10:00 AM - 2:00 PM">10:00 AM - 2:00 PM</SelectItem>
                             <SelectItem value="11:00 AM - 2:00 PM">11:00 AM - 2:00 PM</SelectItem>
                             <SelectItem value="1:00 PM - 5:00 PM">1:00 PM - 5:00 PM</SelectItem>
@@ -395,7 +397,7 @@ Child ${index + 1}:
             </p>
             <div className="bg-muted/30 p-4 rounded-lg">
               <p className="text-sm text-muted-foreground">
-                Check your email for confirmation and next steps. We look forward to starting this STEM journey with your family!
+                We will contact you with the next steps. We look forward to starting this STEM journey with your family!
               </p>
             </div>
           </div>

@@ -12,7 +12,7 @@ const OfficeHours = () => {
   const contactMethods = [
     {
       title: "Phone Support",
-      description: "Call us for quick questions and enrollment support",
+      description: "Call us for quick questions and enrolment support",
       icon: Phone,
       availability: "Monday - Saturday, 8:00 AM - 8:00 PM"
     },

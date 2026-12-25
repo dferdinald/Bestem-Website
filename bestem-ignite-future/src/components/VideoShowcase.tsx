@@ -18,7 +18,7 @@ const VideoShowcase = () => {
             See BeSTEM in <span className="text-primary">Action</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Experience the energy, innovation, and excitement of our programs through 
+            Experience the energy, innovation, and excitement of our programmes through 
             this video showcasing our students and facilities.
           </p>
         </div>
@@ -32,6 +32,7 @@ const VideoShowcase = () => {
               <video 
                 className="w-full h-full object-cover"
                 poster="/WhatsApp Image 2025-10-08 at 21.34.42.jpeg"
+                preload="none"
               >
                 <source src="/WhatsApp Video 2025-10-08 at 21.47.08.mp4" type="video/mp4" />
               </video>

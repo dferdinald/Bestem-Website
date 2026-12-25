@@ -68,7 +68,7 @@ const About = () => {
           <Card className="p-8 shadow-card hover:shadow-primary transition-all duration-300 bg-white">
             <h3 className="text-2xl font-bold mb-4 text-primary">Our Approach</h3>
             <blockquote className="text-lg text-muted-foreground mb-6 italic border-l-4 border-primary pl-4">
-              "We don't focus on memorizing theories. Instead, we create innovation labs where learners build, experiment, and solve challenges."
+              "We don't focus on memorising theories. Instead, we create innovation labs where learners build, experiment, and solve challenges."
             </blockquote>
             <p className="text-muted-foreground mb-6">
               BeSTEM ensures that every learner is equipped with skills to thrive in science, technology, engineering, and mathematics — while becoming leaders who shape the future.

@@ -128,7 +128,7 @@ const Methodology = () => {
               >
                 <div className="lg:flex">
                   <div className="lg:w-1/3 relative overflow-hidden">
-                    <img 
+                    <img loading="lazy" 
                       src={step.image} 
                       alt={step.title}
                       className="w-full h-full object-cover min-h-[300px]"

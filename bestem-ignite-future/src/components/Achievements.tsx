@@ -8,7 +8,7 @@ const Achievements = () => {
       year: "2024",
       title: "UNESCO Education Innovation Award",
       category: "International Recognition",
-      description: "Recognized for outstanding contribution to STEM education innovation in developing countries.",
+      description: "Recognised for outstanding contribution to STEM education innovation in developing countries.",
       icon: Globe,
       color: "primary",
       level: "International"
@@ -33,9 +33,9 @@ const Achievements = () => {
     },
     {
       year: "2022",
-      title: "Best STEM Program - Africa",
+      title: "Best STEM Programme - Africa",
       category: "Continental Recognition",
-      description: "Recognized as the leading STEM education program across the African continent.",
+      description: "Recognised as the leading STEM education programme across the African continent.",
       icon: Medal,
       color: "success",
       level: "Continental"
@@ -140,7 +140,7 @@ const Achievements = () => {
             Recognition & <span className="text-primary">Excellence</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Our commitment to excellence in STEM education has been recognized by leading organizations 
+            Our commitment to excellence in STEM education has been recognised by leading organisations 
             worldwide, and our students continue to achieve remarkable success.
           </p>
         </div>
