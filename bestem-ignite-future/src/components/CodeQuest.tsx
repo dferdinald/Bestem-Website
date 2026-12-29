@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-export const CODE_QUEST_URL = "https://bestem-code-quest.pages.dev/";
+export const CODE_QUEST_URL = "https://code.bestem.cc/";
 
 const CodeQuest = () => (
   <section
