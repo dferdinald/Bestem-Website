@@ -101,31 +101,6 @@ const Achievements = () => {
       organization: "STEMAIDE",
       recognition: "Education Partner",
       year: "2024"
-    },
-    {
-      organization: "Perfect End Int. School",
-      recognition: "Partner School",
-      year: "2024"
-    },
-    {
-      organization: "St. Samuel Int. School",
-      recognition: "Partner School",
-      year: "2024"
-    },
-    {
-      organization: "Hall of Fame Montessori School",
-      recognition: "Partner School",
-      year: "2024"
-    },
-    {
-      organization: "Apostolic Faith School",
-      recognition: "Partner School",
-      year: "2024"
-    },
-    {
-      organization: "SS Peters and Paul Catholic School",
-      recognition: "Partner School",
-      year: "2024"
     }
   ];
 

@@ -146,9 +146,6 @@ export const generateBrochurePDF = () => {
   addLine();
   addBullet('The Ghana STEM Network (2025)');
   addBullet('STEMAIDE');
-  addBullet('Perfect End Int. School, St. Samuel Int. School');
-  addBullet('Hall of Fame Montessori School');
-  addBullet('Apostolic Faith School, SS Peters and Paul Catholic School');
   addSpacer(8);
 
   // Scholarships
