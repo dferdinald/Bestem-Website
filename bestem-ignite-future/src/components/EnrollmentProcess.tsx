@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -8,17 +7,17 @@ const EnrollmentProcess = () => {
   const enrollmentSteps = [
     {
       step: 1,
-      title: "Choose Your Programme",
-      description: "Browse our programmes and select the one that matches your age, interests, and goals.",
+      title: "Choose Your Program",
+      description: "Browse our programs and select the one that matches your age, interests, and goals.",
       icon: FileText,
       color: "primary",
-      action: "Browse Programmes",
-      details: ["Review programme details", "Check age requirements", "Consider schedule options"]
+      action: "Browse Programs",
+      details: ["Review program details", "Check age requirements", "Consider schedule options"]
     },
     {
       step: 2,
       title: "Submit Application",
-      description: "Complete our simple online application form with basic information and programme preferences.",
+      description: "Complete our simple online application form with basic information and program preferences.",
       icon: Users,
       color: "innovation",
       action: "Apply Online",
@@ -27,16 +26,16 @@ const EnrollmentProcess = () => {
     {
       step: 3,
       title: "Assessment & Interview",
-      description: "Participate in a brief assessment and friendly interview to ensure the best programme fit.",
+      description: "Participate in a brief assessment and friendly interview to ensure the best program fit.",
       icon: CheckCircle,
       color: "accent",
       action: "Schedule Assessment",
-      details: ["Online or in-person assessment", "Meet with programme coordinator", "Discuss learning goals"]
+      details: ["Online or in-person assessment", "Meet with program coordinator", "Discuss learning goals"]
     },
     {
       step: 4,
       title: "Secure Your Spot",
-      description: "Complete enrolment with payment and receive your welcome package with all programme details.",
+      description: "Complete enrollment with payment and receive your welcome package with all program details.",
       icon: CreditCard,
       color: "success",
       action: "Complete Payment",
@@ -56,11 +55,11 @@ const EnrollmentProcess = () => {
   const faqs = [
     {
       question: "What age groups do you accept?",
-      answer: "We offer programmes for ages 5 and above, with age-appropriate curriculum for each group."
+      answer: "We offer programs for ages 5 and above, with age-appropriate curriculum for each group."
     },
     {
       question: "Do I need prior STEM experience?",
-      answer: "No prior experience required for foundation programmes. We have programmes for all skill levels."
+      answer: "No prior experience required for foundation programs. We have programs for all skill levels."
     },
     {
       question: "What if I miss a class?",
@@ -77,13 +76,13 @@ const EnrollmentProcess = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <Badge variant="outline" className="mb-4 text-primary border-primary">
-            Enrolment Process
+            Enrollment Process
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
             Start Your <span className="text-primary">STEM Journey</span> Today
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Getting started is easy! Follow our simple 4-step enrolment process and join 
+            Getting started is easy! Follow our simple 4-step enrollment process and join 
             hundreds of students already transforming their futures.
           </p>
         </div>
@@ -123,8 +122,8 @@ const EnrollmentProcess = () => {
                     ))}
                   </ul>
                   
-                  <Button asChild variant="outline" size="sm" className="w-full">
-                    <Link to="/contact#get-in-touch">{step.action}</Link>
+                  <Button variant="outline" size="sm" className="w-full">
+                    {step.action}
                   </Button>
                 </CardContent>
               </Card>
@@ -151,10 +150,10 @@ const EnrollmentProcess = () => {
               <div className="mt-8 p-4 bg-gradient-card rounded-lg">
                 <h4 className="font-semibold text-foreground mb-2">Need Help?</h4>
                 <p className="text-sm text-muted-foreground mb-3">
-                  Our enrolment team is here to assist you through every step of the process.
+                  Our enrollment team is here to assist you through every step of the process.
                 </p>
-                <Button asChild variant="outline" size="sm">
-                  <Link to="/contact#get-in-touch">Contact Enrolment Team</Link>
+                <Button variant="outline" size="sm">
+                  Contact Enrollment Team
                 </Button>
               </div>
             </CardContent>
@@ -176,8 +175,8 @@ const EnrollmentProcess = () => {
               </div>
               
               <div className="mt-8">
-                <Button asChild variant="outline" className="w-full">
-                  <Link to="/contact">View All FAQs</Link>
+                <Button variant="outline" className="w-full">
+                  View All FAQs
                 </Button>
               </div>
             </CardContent>

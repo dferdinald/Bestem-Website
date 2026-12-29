@@ -23,8 +23,8 @@ const ContactForm = () => {
   });
 
   const inquiryTypes = [
-    "Programme Information",
-    "Enrolment Process",
+    "Program Information",
+    "Enrollment Process",
     "Scholarship Opportunities",
     "Partnership Inquiry",
     "General Question",
@@ -120,7 +120,7 @@ Submitted: ${new Date().toLocaleString()}
             Let's Start a <span className="text-primary">Conversation</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Have questions about our programmes? Ready to enrol? Want to partner with us? 
+            Have questions about our programs? Ready to enroll? Want to partner with us? 
             We'd love to hear from you and help you take the next step.
           </p>
         </div>
@@ -152,11 +152,10 @@ Submitted: ${new Date().toLocaleString()}
                   <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label htmlFor="contact-name" className="block text-sm font-semibold text-foreground mb-2">
+                      <label className="block text-sm font-semibold text-foreground mb-2">
                         Full Name *
                       </label>
                       <Input
-                        id="contact-name"
                         type="text"
                         placeholder="Enter your full name"
                         value={formData.name}
@@ -165,11 +164,10 @@ Submitted: ${new Date().toLocaleString()}
                       />
                     </div>
                     <div>
-                      <label htmlFor="contact-email" className="block text-sm font-semibold text-foreground mb-2">
+                      <label className="block text-sm font-semibold text-foreground mb-2">
                         Email Address *
                       </label>
                       <Input
-                        id="contact-email"
                         type="email"
                         placeholder="Enter your email"
                         value={formData.email}
@@ -181,11 +179,10 @@ Submitted: ${new Date().toLocaleString()}
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label htmlFor="contact-phone" className="block text-sm font-semibold text-foreground mb-2">
+                      <label className="block text-sm font-semibold text-foreground mb-2">
                         Phone Number
                       </label>
                       <Input
-                        id="contact-phone"
                         type="tel"
                         placeholder="Enter your phone number"
                         value={formData.phone}
@@ -193,11 +190,11 @@ Submitted: ${new Date().toLocaleString()}
                       />
                     </div>
                     <div>
-                      <label htmlFor="contact-inquiryType" className="block text-sm font-semibold text-foreground mb-2">
+                      <label className="block text-sm font-semibold text-foreground mb-2">
                         Inquiry Type *
                       </label>
-                      <Select required onValueChange={(value) => handleInputChange("inquiryType", value)}>
-                        <SelectTrigger id="contact-inquiryType">
+                      <Select onValueChange={(value) => handleInputChange("inquiryType", value)}>
+                        <SelectTrigger>
                           <SelectValue placeholder="Select inquiry type" />
                         </SelectTrigger>
                         <SelectContent>
@@ -212,11 +209,10 @@ Submitted: ${new Date().toLocaleString()}
                   </div>
 
                   <div>
-                    <label htmlFor="contact-subject" className="block text-sm font-semibold text-foreground mb-2">
+                    <label className="block text-sm font-semibold text-foreground mb-2">
                       Subject *
                     </label>
                     <Input
-                        id="contact-subject"
                       type="text"
                       placeholder="Brief subject of your message"
                       value={formData.subject}
@@ -226,11 +222,10 @@ Submitted: ${new Date().toLocaleString()}
                   </div>
 
                   <div>
-                    <label htmlFor="contact-message" className="block text-sm font-semibold text-foreground mb-2">
+                    <label className="block text-sm font-semibold text-foreground mb-2">
                       Message *
                     </label>
                     <Textarea
-                        id="contact-message"
                       placeholder="Tell us more about your inquiry..."
                       rows={6}
                       value={formData.message}
@@ -298,7 +293,7 @@ Submitted: ${new Date().toLocaleString()}
                     <span className="font-semibold">Same day</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-muted-foreground">Enrolment questions:</span>
+                    <span className="text-muted-foreground">Enrollment questions:</span>
                     <span className="font-semibold">Within 2 hours</span>
                   </div>
                 </div>
@@ -308,6 +303,9 @@ Submitted: ${new Date().toLocaleString()}
             <Card className="bg-white shadow-card">
               <CardContent className="p-6">
                 <h3 className="text-lg font-bold mb-4 text-foreground">Office Hours</h3>
+                <p className="text-muted-foreground text-sm mb-4">
+                  Available Monday - Saturday, 8:00 AM - 8:00 PM for all inquiries.
+                </p>
                 <div className="text-sm text-muted-foreground space-y-1">
                   <div>Monday - Friday: 8 AM - 6 PM</div>
                   <div>Saturday: 8 AM - 8 PM</div>

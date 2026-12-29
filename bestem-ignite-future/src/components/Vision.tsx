@@ -43,21 +43,21 @@ const Vision = () => {
             <CardContent className="p-8">
               <div className="flex items-center mb-6">
                 <div className="bg-innovation/20 p-3 rounded-lg mr-4">
-                  <Target className="w-8 h-8 text-accent" />
+                  <Target className="w-8 h-8 text-innovation" />
                 </div>
                 <h3 className="text-2xl font-bold">Our Mission</h3>
               </div>
               <div className="space-y-4">
                 <div className="flex items-start space-x-3">
-                  <Globe className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
+                  <Globe className="w-5 h-5 text-success mt-1 flex-shrink-0" />
                   <p className="opacity-90">Make STEM education practical, accessible, and inspiring for all learners</p>
                 </div>
                 <div className="flex items-start space-x-3">
-                  <Users className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
+                  <Users className="w-5 h-5 text-success mt-1 flex-shrink-0" />
                   <p className="opacity-90">Equip students with real-world skills for careers, leadership, and global citizenship</p>
                 </div>
                 <div className="flex items-start space-x-3">
-                  <Lightbulb className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
+                  <Lightbulb className="w-5 h-5 text-success mt-1 flex-shrink-0" />
                   <p className="opacity-90">Provide spaces where curiosity meets creativity, and ideas turn into impactful innovations</p>
                 </div>
               </div>
@@ -76,7 +76,7 @@ const Vision = () => {
             </div>
             
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 border border-white/20">
-              <Target className="w-12 h-12 text-accent mx-auto mb-4" />
+              <Target className="w-12 h-12 text-innovation mx-auto mb-4" />
               <h4 className="text-xl font-semibold text-white mb-2">Industry Bridge</h4>
               <p className="text-white/80 text-sm">Bridging the gap between learning and industry skills</p>
             </div>
@@ -88,7 +88,7 @@ const Vision = () => {
             </div>
             
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 border border-white/20">
-              <Users className="w-12 h-12 text-accent mx-auto mb-4" />
+              <Users className="w-12 h-12 text-success mx-auto mb-4" />
               <h4 className="text-xl font-semibold text-white mb-2">Real Projects</h4>
               <p className="text-white/80 text-sm">Building confidence through practical solutions</p>
             </div>

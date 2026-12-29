@@ -9,23 +9,23 @@ const Timeline = () => {
       title: "The Vision Begins",
       description: "Bright Selorm Dumevi founded BeSTEM Innovation Hub with a vision to transform STEM education in Ghana through hands-on learning.",
       icon: Lightbulb,
-      color: "accent",
-      achievements: ["Founded by Bright Selorm Dumevi", "First pilot programme with 25 students"]
+      color: "primary",
+      achievements: ["Founded by Bright Selorm Dumevi", "First pilot program with 25 students"]
     },
     {
       year: "2020",
       title: "First Innovation Lab",
       description: "Opened our first state-of-the-art innovation lab in Accra, equipped with 3D printers, robotics kits, and programming stations.",
       icon: Building,
-      color: "accent",
-      achievements: ["1,000 sq ft innovation lab", "Served 150+ students", "5 core programmes launched"]
+      color: "innovation",
+      achievements: ["1,000 sq ft innovation lab", "Served 150+ students", "5 core programs launched"]
     },
     {
       year: "2021",
       title: "Community Expansion",
-      description: "Expanded outreach programmes to underserved communities, bringing STEM education directly to students who needed it most.",
+      description: "Expanded outreach programs to underserved communities, bringing STEM education directly to students who needed it most.",
       icon: Users,
-      color: "accent",
+      color: "success",
       achievements: ["Reached 10 communities", "Mobile STEM lab launched", "300+ students impacted"]
     },
     {
@@ -39,18 +39,18 @@ const Timeline = () => {
     {
       year: "2023",
       title: "International Partnerships",
-      description: "Formed strategic partnerships with international organisations and launched our first exchange programme.",
+      description: "Formed strategic partnerships with international organizations and launched our first exchange program.",
       icon: Globe,
-      color: "accent",
-      achievements: ["UNESCO partnership", "MIT collaboration", "International exchange programme"]
+      color: "primary",
+      achievements: ["UNESCO partnership", "MIT collaboration", "International exchange program"]
     },
     {
       year: "2024",
       title: "Scaling Impact",
       description: "Launched our largest expansion yet, opening new facilities and reaching our goal of 1000+ students annually.",
       icon: Rocket,
-      color: "accent",
-      achievements: ["Second campus opened", "1000+ students milestone", "5 programmes offered"]
+      color: "innovation",
+      achievements: ["Second campus opened", "1000+ students milestone", "5 programs offered"]
     }
   ];
 

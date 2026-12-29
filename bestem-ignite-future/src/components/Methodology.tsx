@@ -2,6 +2,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Brain, Target, Users, Lightbulb, Cog, TrendingUp, CheckCircle } from "lucide-react";
+import classroomImage from "@/assets/gallery-classroom.jpg";
+import codingImage from "@/assets/gallery-coding.jpg";
+import roboticsImage from "@/assets/robotics-lab.jpg";
+import experimentsImage from "@/assets/gallery-experiments.jpg";
+import presentationImage from "@/assets/gallery-presentation.jpg";
 
 const Methodology = () => {
   const methodologySteps = [
@@ -12,7 +17,7 @@ const Methodology = () => {
       icon: Lightbulb,
       color: "primary",
       activities: ["Problem identification workshops", "Brainstorming sessions", "Research and investigation"],
-      image: "/pictures/step 1.jpg"
+      image: classroomImage
     },
     {
       step: "02",
@@ -21,7 +26,7 @@ const Methodology = () => {
       icon: Brain,
       color: "innovation",
       activities: ["Design thinking workshops", "Prototype development", "Project planning sessions"],
-      image: "/pictures/step 2.jpg"
+      image: codingImage
     },
     {
       step: "03",
@@ -30,7 +35,7 @@ const Methodology = () => {
       icon: Cog,
       color: "accent",
       activities: ["3D printing and modeling", "Programming and coding", "Electronics and robotics"],
-      image: "/pictures/step 3.jpg"
+      image: roboticsImage
     },
     {
       step: "04",
@@ -39,7 +44,7 @@ const Methodology = () => {
       icon: Target,
       color: "success",
       activities: ["Solution testing", "Peer feedback sessions", "Iterative improvements"],
-      image: "/pictures/step 4.jpg"
+      image: experimentsImage
     },
     {
       step: "05",
@@ -48,7 +53,7 @@ const Methodology = () => {
       icon: Users,
       color: "primary",
       activities: ["Community presentations", "Knowledge sharing", "Impact measurement"],
-      image: "/pictures/step 5.jpg"
+      image: presentationImage
     }
   ];
 
@@ -123,14 +128,18 @@ const Methodology = () => {
               >
                 <div className="lg:flex">
                   <div className="lg:w-1/3 relative overflow-hidden">
-                    <img loading="lazy" 
+                    <img 
                       src={step.image} 
                       alt={step.title}
                       className="w-full h-full object-cover min-h-[300px]"
                     />
-                    <div className="absolute left-4 bottom-4 flex items-center gap-3 rounded-full bg-black/55 backdrop-blur-sm border border-white/30 pl-5 pr-3 py-2 text-white">
-                      <span className="text-2xl font-bold">{step.step}</span>
-                      <step.icon className="w-6 h-6" />
+                    <div className="absolute inset-0 bg-gradient-to-br from-black/60 to-black/30 flex items-center justify-center">
+                      <div className="text-center text-white">
+                        <div className="text-6xl font-bold mb-4 opacity-90">{step.step}</div>
+                        <div className="p-4 bg-white/20 backdrop-blur-sm rounded-full inline-block border-2 border-white/40">
+                          <step.icon className="w-12 h-12" />
+                        </div>
+                      </div>
                     </div>
                   </div>
                   
@@ -188,6 +197,32 @@ const Methodology = () => {
           </div>
         </div>
 
+        {/* Research & Evidence */}
+        <div className="bg-gradient-card p-8 rounded-2xl">
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-bold mb-4 text-foreground">
+              Evidence-Based Approach
+            </h3>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Our methodology is backed by extensive research and continuously refined based on student outcomes and feedback.
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div className="text-center">
+              <div className="text-3xl font-bold text-primary mb-2">95%</div>
+              <div className="text-muted-foreground">Student Engagement Rate</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-primary mb-2">87%</div>
+              <div className="text-muted-foreground">Skill Improvement</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-primary mb-2">92%</div>
+              <div className="text-muted-foreground">Parent Satisfaction</div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

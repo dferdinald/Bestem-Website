@@ -177,7 +177,7 @@ const EventGallery = () => {
               <div className="grid grid-cols-2 gap-4">
                 {currentEventData.images.map((image, index) => (
                   <div key={index} className="aspect-square rounded-lg overflow-hidden group cursor-pointer hover:shadow-lg transition-all relative">
-                    <img loading="lazy" 
+                    <img 
                       src={image.src} 
                       alt={image.caption}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"

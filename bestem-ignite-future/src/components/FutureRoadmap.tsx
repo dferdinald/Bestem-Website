@@ -4,7 +4,7 @@ import { Calendar, Rocket, Globe, Building } from "lucide-react";
 
 const FutureRoadmap = () => {
   const roadmapItems = [
-    { year: "2024", title: "Digital Expansion", description: "Launch online programmes and virtual labs", icon: Rocket },
+    { year: "2024", title: "Digital Expansion", description: "Launch online programs and virtual labs", icon: Rocket },
     { year: "2025", title: "Regional Growth", description: "Open second campus in Kumasi", icon: Building },
     { year: "2026", title: "International Reach", description: "Expand to neighboring West African countries", icon: Globe },
     { year: "2027", title: "Innovation Network", description: "Establish 10 innovation hubs across Ghana", icon: Building }

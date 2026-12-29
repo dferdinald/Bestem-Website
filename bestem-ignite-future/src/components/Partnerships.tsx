@@ -7,8 +7,8 @@ const Partnerships = () => {
     { name: "MIT", type: "Academic", description: "Research collaboration and curriculum development" },
     { name: "UNESCO", type: "International", description: "Education innovation and global best practices" },
     { name: "Google for Education", type: "Technology", description: "Digital tools and teacher training" },
-    { name: "Microsoft Education", type: "Technology", description: "Cloud services and certification programmes" },
-    { name: "Ghana Ministry of Education", type: "Government", description: "Policy alignment and national programmes" },
+    { name: "Microsoft Education", type: "Technology", description: "Cloud services and certification programs" },
+    { name: "Ghana Ministry of Education", type: "Government", description: "Policy alignment and national programs" },
     { name: "UNICEF Ghana", type: "International", description: "Child education and development initiatives" }
   ];
 

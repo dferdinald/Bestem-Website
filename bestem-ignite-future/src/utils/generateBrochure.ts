@@ -1,6 +1,6 @@
+import jsPDF from 'jspdf';
 
-export const generateBrochurePDF = async () => {
-  const { default: jsPDF } = await import('jspdf');
+export const generateBrochurePDF = () => {
   const doc = new jsPDF('p', 'mm', 'a4');
   const pageWidth = doc.internal.pageSize.getWidth();
   const pageHeight = doc.internal.pageSize.getHeight();
@@ -64,13 +64,13 @@ export const generateBrochurePDF = async () => {
   // About Section
   addText('About BeSTEM', 16, true, [59, 130, 246]);
   addLine();
-  addText('BeSTEM Innovation Hub is a leading STEM education organisation in Ghana, dedicated to empowering young minds through hands-on learning experiences. We create innovation labs where learners build, experiment, and solve real-world challenges.');
+  addText('BeSTEM Innovation Hub is a leading STEM education organization in Ghana, dedicated to empowering young minds through hands-on learning experiences. We create innovation labs where learners build, experiment, and solve real-world challenges.');
   addSpacer(3);
   addText('Our Mission: To transform STEM education by making it practical, engaging, and accessible to all students aged 5 and above.', 10, true);
   addSpacer(8);
 
   // Programs Section
-  addText('Our Programmes', 16, true, [59, 130, 246]);
+  addText('Our Programs', 16, true, [59, 130, 246]);
   addLine();
 
   const programs = [
@@ -99,13 +99,13 @@ export const generateBrochurePDF = async () => {
       price: 'GHS 1,600'
     },
     {
-      name: 'Robotics & Engineering',
+      name: 'Engineering & Robotics',
       description: 'Practical problem-solving using modern tools and technologies',
       highlights: ['Robotics Design', '3D Printing', 'Automation'],
       price: 'GHS 1,500'
     },
     {
-      name: 'STEM Entrepreneurship',
+      name: 'Entrepreneurship in STEM',
       description: 'Nurturing creativity, leadership, and business thinking',
       highlights: ['Business Planning', 'Leadership Skills', 'Innovation'],
       price: 'GHS 1,200'
@@ -138,7 +138,7 @@ export const generateBrochurePDF = async () => {
   addBullet('Expert Instructors - Passionate educators with industry experience');
   addBullet('Modern Facilities - State-of-the-art labs with cutting-edge equipment');
   addBullet('Small Class Sizes - 10-30 students for quality instruction');
-  addBullet('Certification - Industry-recognised certificates upon completion');
+  addBullet('Certification - Industry-recognized certificates upon completion');
   addSpacer(8);
 
   // Partnerships

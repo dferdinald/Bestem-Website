@@ -1,17 +1,19 @@
 import Navigation from "@/components/Navigation";
-import PageHero from "@/components/PageHero";
-import Footer from "@/components/Footer";
 import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 import ContactForm from "@/components/ContactForm";
+import ContactFAQ from "@/components/ContactFAQ";
+import OfficeHours from "@/components/OfficeHours";
 
 const ContactPage = () => {
   return (
     <div className="min-h-screen">
       <Navigation />
-      <main>
-        <PageHero title="Talk to us" text="Partner your school, enrol a child or train your teachers." image="/pictures/contact header.jpg" />
+      <main className="pt-16">
         <Contact />
         <ContactForm />
+        <OfficeHours />
+        <ContactFAQ />
       </main>
       <Footer />
     </div>

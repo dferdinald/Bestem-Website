@@ -134,6 +134,36 @@ const CoreValues = () => {
           ))}
         </div>
 
+        {/* Values in Action */}
+        <div className="bg-gradient-card p-8 rounded-2xl">
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-bold mb-4 text-foreground">
+              Values in Action
+            </h3>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              See how our values translate into real outcomes and experiences for our students and community.
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="text-center">
+              <div className="text-3xl font-bold text-primary mb-2">100%</div>
+              <div className="text-muted-foreground mb-2">Inclusive Environment</div>
+              <div className="text-sm text-muted-foreground">Every student feels welcome and supported</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-primary mb-2">50+</div>
+              <div className="text-muted-foreground mb-2">Community Projects</div>
+              <div className="text-sm text-muted-foreground">Real-world solutions developed by students</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-primary mb-2">95%</div>
+              <div className="text-muted-foreground mb-2">Student Satisfaction</div>
+              <div className="text-sm text-muted-foreground">Students love learning with us</div>
+            </div>
+          </div>
+        </div>
+
         {/* Call to Action */}
         <div className="mt-16 text-center">
           <h3 className="text-2xl font-bold mb-4 text-foreground">

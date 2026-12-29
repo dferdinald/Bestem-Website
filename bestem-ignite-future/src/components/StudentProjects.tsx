@@ -1,7 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Award, Eye, Heart } from "lucide-react";
+import { Award, Eye, Heart, Share2 } from "lucide-react";
 
 const StudentProjects = () => {
   const projects = [
@@ -9,7 +9,7 @@ const StudentProjects = () => {
       title: "Smart Irrigation System",
       student: "Akosua Mensah, Age 16",
       program: "Robotics & Engineering",
-      description: "An automated irrigation system that uses soil moisture sensors and weather data to optimise water usage for local farmers.",
+      description: "An automated irrigation system that uses soil moisture sensors and weather data to optimize water usage for local farmers.",
       impact: "Helped 20+ farmers reduce water usage by 30%",
       image: "/WhatsApp Image 2025-10-08 at 21.30.07.jpeg",
       awards: ["National Innovation Award", "Best Environmental Solution"],
@@ -74,7 +74,7 @@ const StudentProjects = () => {
               className="group hover:shadow-primary transition-all duration-300 hover:-translate-y-2 bg-white overflow-hidden"
             >
               <div className="aspect-video bg-gradient-primary relative overflow-hidden">
-                <img loading="lazy" 
+                <img 
                   src={project.image} 
                   alt={project.title}
                   className="w-full h-full object-cover"
@@ -129,6 +129,19 @@ const StudentProjects = () => {
                   </div>
                 </div>
                 
+                <div className="flex items-center justify-between">
+                  <Button variant="outline" size="sm">
+                    View Details
+                  </Button>
+                  <div className="flex space-x-2">
+                    <Button variant="ghost" size="sm">
+                      <Heart className="w-4 h-4" />
+                    </Button>
+                    <Button variant="ghost" size="sm">
+                      <Share2 className="w-4 h-4" />
+                    </Button>
+                  </div>
+                </div>
               </CardContent>
             </Card>
           ))}

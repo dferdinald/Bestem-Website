@@ -1,63 +1,45 @@
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
-// Every picture dropped into src/assets/gallery shows up in the swipe row.
-const more = Object.values(
-  import.meta.glob("@/assets/gallery/*.{jpg,jpeg,png,webp,JPG,JPEG,PNG}", { eager: true, import: "default" })
-) as string[];
-
 const Gallery = () => {
-  const row = useRef<HTMLDivElement>(null);
-  const slide = (way: number) =>
-    row.current?.scrollBy({ left: way * row.current.clientWidth * 0.8, behavior: "smooth" });
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
 
   const galleryImages = [
     {
-      src: "/pictures/gallery 1.jpg",
-      title: "Life at BeSTEM",
-      description: "Pupils and their mBot robots in class"
+      src: "/WhatsApp Image 2025-10-08 at 21.30.07.jpeg",
+      title: "BeSTEM in Action",
+      description: "Capturing moments of learning and discovery at BeSTEM Innovation Hub"
     },
     {
-      src: "/pictures/gallery 2.jpg",
-      title: "Moments from class",
-      description: "Building, coding and learning together"
+      src: "/WhatsApp Image 2025-10-08 at 21.30.08.jpeg",
+      title: "Hands-on Learning",
+      description: "Students engaging with technology and innovation"
     },
     {
-      src: "/pictures/gallery 3.jpg",
-      title: "Presenting on stage",
-      description: "A pupil explains the team's robot to an audience"
+      src: "/WhatsApp Image 2025-10-08 at 21.34.42.jpeg",
+      title: "Innovation Lab",
+      description: "Our students exploring STEM concepts through practical projects"
     },
     {
-      src: "/pictures/gallery 4.jpg",
-      title: "In class",
-      description: "Hands up during a BeSTEM lesson"
+      src: "/WhatsApp Image 2025-10-08 at 21.34.43 (1).jpeg",
+      title: "STEM Workshop",
+      description: "Building robots and electronics projects in our innovation lab"
     },
     {
-      src: "/pictures/gallery 5.jpg",
-      title: "Coding an Arduino",
-      description: "Pupils work together on a laptop and circuit board"
+      src: "/WhatsApp Image 2025-10-08 at 21.34.43.jpeg",
+      title: "Creative Learning",
+      description: "Students working on exciting STEM projects"
     },
     {
-      src: "/pictures/gallery 6.jpg",
-      title: "Wiring a circuit",
-      description: "A pupil connects wires on a breadboard"
+      src: "/WhatsApp Image 2025-10-08 at 21.34.44 (1).jpeg",
+      title: "Team Collaboration",
+      description: "Learning together and building the future"
     },
     {
-      src: "/pictures/gallery 7.jpg",
-      title: "Working as a team",
-      description: "Three pupils test their circuit"
-    },
-    {
-      src: "/pictures/gallery 8.jpg",
-      title: "Digital creativity",
-      description: "Creating and sharing with everyday technology"
-    },
-    {
-      src: "/pictures/gallery 9.jpg",
-      title: "Early Bloomers Montessori",
-      description: "Building an mBot with an instructor"
+      src: "/WhatsApp Image 2025-10-08 at 21.34.44.jpeg",
+      title: "Innovation Showcase",
+      description: "Celebrating our students' achievements and creativity"
     }
   ];
 
@@ -104,7 +86,7 @@ const Gallery = () => {
               onClick={() => openModal(index)}
             >
               <div className="aspect-video overflow-hidden">
-                <img loading="lazy"
+                <img
                   src={image.src}
                   alt={image.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
@@ -120,32 +102,6 @@ const Gallery = () => {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Swipe row */}
-        <div className="mt-20">
-          <div className="flex items-center justify-between mb-6">
-            <h3 className="text-3xl font-bold text-primary">More moments</h3>
-            <div className="flex gap-2">
-              <Button variant="secondary" size="icon" aria-label="Previous pictures" onClick={() => slide(-1)}>
-                <ChevronLeft className="w-6 h-6" />
-              </Button>
-              <Button variant="secondary" size="icon" aria-label="Next pictures" onClick={() => slide(1)}>
-                <ChevronRight className="w-6 h-6" />
-              </Button>
-            </div>
-          </div>
-          <div ref={row} tabIndex={0} className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4">
-            {more.map((src, i) => (
-              <img
-                key={src}
-                src={src}
-                alt={`BeSTEM moment ${i + 1}`}
-                loading="lazy"
-                className="h-72 md:h-96 w-auto max-w-[85vw] object-cover rounded-xl snap-start shrink-0"
-              />
-            ))}
-          </div>
         </div>
 
         {/* Modal */}
@@ -182,7 +138,7 @@ const Gallery = () => {
               </Button>
 
               {/* Image */}
-              <img loading="lazy"
+              <img
                 src={galleryImages[selectedImage].src}
                 alt={galleryImages[selectedImage].title}
                 className="max-w-full max-h-full object-contain rounded-lg"

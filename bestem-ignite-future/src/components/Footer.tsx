@@ -1,14 +1,20 @@
-import { Link } from "react-router-dom";
 import { Lightbulb, Mail, Phone, MapPin } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="text-primary-foreground py-12 bg-[#00205c]">
+    <footer className="bg-primary text-primary-foreground py-12">
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* Logo and Description */}
           <div className="space-y-4">
-            <img src="/bestemlogo.png" alt="BeSTEM Innovation Hub" className="h-20 w-auto bg-white rounded-xl p-3" />
+            <div className="flex items-center space-x-3">
+              <img 
+                src="/BeSTEM_logo-removebg-preview.png" 
+                alt="BeSTEM Logo" 
+                className="h-10 w-10 object-contain"
+              />
+              <span className="text-xl font-bold">BeSTEM Innovation Hub</span>
+            </div>
             <p className="text-primary-foreground/80 leading-relaxed">
               Igniting curiosity, innovation & leadership through STEM education. Creating tomorrow's changemakers today.
             </p>
@@ -18,18 +24,18 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="text-lg font-semibold">Quick Links</h3>
             <div className="space-y-2">
-              <Link to="/about" className="block text-primary-foreground/80 hover:text-white transition-colors">
+              <a href="#about" className="block text-primary-foreground/80 hover:text-white transition-colors">
                 About Us
-              </Link>
-              <Link to="/programs" className="block text-primary-foreground/80 hover:text-white transition-colors">
-                Programmes
-              </Link>
-              <Link to="/vision" className="block text-primary-foreground/80 hover:text-white transition-colors">
+              </a>
+              <a href="#programs" className="block text-primary-foreground/80 hover:text-white transition-colors">
+                Programs
+              </a>
+              <a href="#vision" className="block text-primary-foreground/80 hover:text-white transition-colors">
                 Vision & Mission
-              </Link>
-              <Link to="/contact" className="block text-primary-foreground/80 hover:text-white transition-colors">
+              </a>
+              <a href="#contact" className="block text-primary-foreground/80 hover:text-white transition-colors">
                 Contact Us
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -73,7 +79,7 @@ const Footer = () => {
 
         <div className="border-t border-primary-foreground/20 pt-8 text-center">
           <p className="text-primary-foreground/80">
-            © {new Date().getFullYear()} BeSTEM Innovation Hub. Building the future through STEM education.
+            © 2024 BeSTEM Innovation Hub. Building the future through STEM education.
           </p>
         </div>
       </div>

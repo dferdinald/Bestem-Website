@@ -4,9 +4,9 @@ import { Users, School, Heart } from "lucide-react";
 
 const CommunityImpact = () => {
   const impactMetrics = [
-    { icon: Users, number: "500+", label: "Students Reached", description: "Across all programmes and initiatives" },
+    { icon: Users, number: "500+", label: "Students Reached", description: "Across all programs and initiatives" },
     { icon: School, number: "15+", label: "Partner Schools", description: "Collaborating to expand STEM access" },
-    { icon: Heart, number: "10+", label: "Communities Served", description: "Through outreach programmes" }
+    { icon: Heart, number: "10+", label: "Communities Served", description: "Through outreach programs" }
   ];
 
   return (

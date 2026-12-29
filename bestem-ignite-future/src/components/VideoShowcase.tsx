@@ -18,7 +18,8 @@ const VideoShowcase = () => {
             See BeSTEM in <span className="text-primary">Action</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Watch a robot drive and turn in this short clip.
+            Experience the energy, innovation, and excitement of our programs through 
+            this video showcasing our students and facilities.
           </p>
         </div>
 
@@ -30,8 +31,7 @@ const VideoShowcase = () => {
             <div className="relative aspect-video bg-gradient-primary">
               <video 
                 className="w-full h-full object-cover"
-                poster="/pictures/video cover.jpg"
-                preload="none"
+                poster="/WhatsApp Image 2025-10-08 at 21.34.42.jpeg"
               >
                 <source src="/WhatsApp Video 2025-10-08 at 21.47.08.mp4" type="video/mp4" />
               </video>
@@ -44,11 +44,11 @@ const VideoShowcase = () => {
               
               <CardContent className="p-6">
               <h3 className="text-2xl font-bold text-foreground group-hover:text-primary transition-colors mb-3">
-                A BeSTEM robot on the move
+                BeSTEM Innovation Hub in Action
                 </h3>
               <p className="text-muted-foreground leading-relaxed">
-                A robot drives and turns on a test board.
-              </p>
+                Watch our students engage in hands-on learning, explore innovative projects, and develop the skills they need to become tomorrow's changemakers.
+                </p>
               </CardContent>
             </Card>
         </div>

@@ -1,25 +1,23 @@
 import Navigation from "@/components/Navigation";
-import PageHero from "@/components/PageHero";
-import Footer from "@/components/Footer";
 import Programs from "@/components/Programs";
-import Services from "@/components/Services";
-import Schools from "@/components/Schools";
-import CallToAction from "@/components/CallToAction";
+import Footer from "@/components/Footer";
+import ProgramDetails from "@/components/ProgramDetails";
+import Curriculum from "@/components/Curriculum";
+import ProgramSchedule from "@/components/ProgramSchedule";
+import EnrollmentProcess from "@/components/EnrollmentProcess";
+// import ProgramPricing from "@/components/ProgramPricing";
 
 const ProgramsPage = () => {
   return (
     <div className="min-h-screen">
       <Navigation />
-      <main>
-        <PageHero title="What we offer" text="School programmes, Saturday classes and teacher training." image="/pictures/programmes header.jpg" />
-        <section className="py-20 bg-primary">
-          <div className="container mx-auto px-6">
-            <Services />
-          </div>
-        </section>
+      <main className="pt-16">
         <Programs />
-        <Schools />
-        <CallToAction />
+        <ProgramDetails />
+        <Curriculum />
+        <ProgramSchedule />
+        {/* <ProgramPricing /> */}
+        <EnrollmentProcess />
       </main>
       <Footer />
     </div>

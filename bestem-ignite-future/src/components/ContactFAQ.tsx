@@ -11,22 +11,22 @@ const ContactFAQ = () => {
     {
       category: "General",
       question: "What age groups do you serve?",
-      answer: "We offer programmes for students aged 5 and above, with age-appropriate curriculum designed for different developmental stages. Our programmes are flexible and cater to learners from beginners to advanced levels."
+      answer: "We offer programs for students aged 5 and above, with age-appropriate curriculum designed for different developmental stages. Our programs are flexible and cater to learners from beginners to advanced levels."
     },
     {
-      category: "Enrolment",
-      question: "How do I enrol my child?",
-      answer: "Enrolment is a simple 4-step process: 1) Choose your programme, 2) Submit online application, 3) Complete assessment/interview, 4) Secure your spot with payment. Our enrolment team will guide you through each step."
+      category: "Enrollment",
+      question: "How do I enroll my child?",
+      answer: "Enrollment is a simple 4-step process: 1) Choose your program, 2) Submit online application, 3) Complete assessment/interview, 4) Secure your spot with payment. Our enrollment team will guide you through each step."
     },
     {
-      category: "Programmes",
+      category: "Programs",
       question: "Do you offer online classes?",
-      answer: "Yes! We offer both in-person and online programme options. Our hybrid model allows students to access our curriculum remotely while still participating in hands-on projects through take-home kits."
+      answer: "Yes! We offer both in-person and online program options. Our hybrid model allows students to access our curriculum remotely while still participating in hands-on projects through take-home kits."
     },
     {
       category: "Financial",
       question: "Are scholarships available?",
-      answer: "Absolutely! We offer need-based scholarships (up to 100% coverage), merit-based scholarships, and various discount programmes. We believe every child deserves access to quality STEM education regardless of financial circumstances."
+      answer: "Absolutely! We offer need-based scholarships (up to 100% coverage), merit-based scholarships, and various discount programs. We believe every child deserves access to quality STEM education regardless of financial circumstances."
     },
     {
       category: "Schedule",
@@ -36,7 +36,7 @@ const ContactFAQ = () => {
     {
       category: "Requirements",
       question: "Does my child need prior STEM experience?",
-      answer: "No prior experience is required for our foundation programmes. We assess each student's current level and provide appropriate support to ensure success regardless of their starting point."
+      answer: "No prior experience is required for our foundation programs. We assess each student's current level and provide appropriate support to ensure success regardless of their starting point."
     },
     {
       category: "Support",
@@ -65,8 +65,8 @@ const ContactFAQ = () => {
             Got <span className="text-primary">Questions?</span> We Have Answers
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Find quick answers to the most common questions about our programmes, 
-            enrolment process, and policies.
+            Find quick answers to the most common questions about our programs, 
+            enrollment process, and policies.
           </p>
         </div>
 
