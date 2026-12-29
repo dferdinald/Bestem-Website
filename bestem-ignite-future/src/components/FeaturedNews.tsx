@@ -14,49 +14,6 @@ const FeaturedNews = () => {
 
   useEffect(() => {
     const fetchNews = async () => {
-      try {
-        setLoading(true);
-        
-        const API_KEY = '14319ba4536445489d836d626dd4756f';
-        
-        // Only attempt to fetch if we have a real API key
-        if (API_KEY !== 'YOUR_API_KEY_HERE') {
-          const response = await fetch(
-            `https://newsapi.org/v2/everything?q=STEM+education+OR+robotics+OR+AI+education&language=en&sortBy=publishedAt&pageSize=3&apiKey=${API_KEY}`
-          );
-          
-          if (!response.ok) {
-            throw new Error('Failed to fetch news');
-          }
-
-          const data = await response.json();
-          
-          if (data.articles && data.articles.length > 0) {
-            const formattedNews = data.articles.slice(0, 3).map((article: any, index: number) => ({
-              id: index + 1,
-              title: article.title,
-              excerpt: article.description || article.content?.substring(0, 150) + '...',
-              date: article.publishedAt,
-              readTime: "3 min read",
-              category: index === 0 ? "Latest" : "STEM News",
-              icon: index === 0 ? Trophy : (index === 1 ? Lightbulb : Users),
-              color: index === 0 ? "accent" : (index === 1 ? "innovation" : "primary"),
-              featured: index === 0,
-              url: article.url,
-              source: article.source.name
-            }));
-            setNewsItems(formattedNews);
-            setError(null);
-            return;
-          }
-        } else {
-          // Use static news when no API key
-          throw new Error('No API key configured');
-        }
-        setError(null);
-      } catch (err) {
-        console.error('Error fetching news:', err);
-        // Use fallback static news on error
         setNewsItems([
           {
             id: 1,
@@ -95,76 +52,15 @@ const FeaturedNews = () => {
             source: "BeSTEM Hub"
           }
         ]);
-      } finally {
-        setLoading(false);
-      }
+      setLoading(false);
     };
 
     fetchNews();
-    // Refresh news every 30 minutes
-    const newsInterval = setInterval(fetchNews, 30 * 60 * 1000);
-    
-    return () => clearInterval(newsInterval);
   }, []);
 
   // Fetch upcoming events
   useEffect(() => {
     const fetchEvents = async () => {
-      try {
-        setEventsLoading(true);
-        
-        const API_KEY = '14319ba4536445489d836d626dd4756f';
-        
-        // Fetch events-related news (STEM conferences, workshops, competitions)
-        if (API_KEY !== 'YOUR_API_KEY_HERE') {
-          const response = await fetch(
-            `https://newsapi.org/v2/everything?q=(STEM+OR+robotics+OR+AI+OR+science+OR+technology+OR+engineering)+AND+(event+OR+conference+OR+competition+OR+workshop+OR+expo)&language=en&sortBy=publishedAt&pageSize=5&apiKey=${API_KEY}`
-          );
-          
-          if (!response.ok) {
-            throw new Error('Failed to fetch events');
-          }
-
-          const data = await response.json();
-          
-          if (data.articles && data.articles.length > 0) {
-            // Extract potential event information from news articles
-            const formattedEvents = data.articles.slice(0, 3).map((article: any, index: number) => {
-              const publishDate = new Date(article.publishedAt);
-              // Project events 1-3 weeks into the future
-              const futureDate = new Date(publishDate.getTime() + (7 + index * 7) * 24 * 60 * 60 * 1000);
-              
-              // Clean up title - extract event-like text
-              let eventTitle = article.title;
-              // Remove source suffix like " - CNN" or " | Tech News"
-              eventTitle = eventTitle.split(/[-|]/)[0].trim();
-              // Limit length
-              eventTitle = eventTitle.substring(0, 65);
-              
-              // Clean up description to be more event-like
-              let description = article.description || "Exciting STEM learning opportunity";
-              description = description.substring(0, 100).trim();
-              if (description.length >= 100) description += "...";
-              
-              return {
-                title: eventTitle,
-                date: futureDate.toISOString().split('T')[0],
-                time: index === 0 ? "9:00 AM - 4:00 PM" : (index === 1 ? "2:00 PM - 6:00 PM" : "10:00 AM - 12:00 PM"),
-                description: description,
-                url: article.url
-              };
-            });
-            setUpcomingEvents(formattedEvents);
-            return;
-          }
-        }
-        
-        // Fallback to static events
-        throw new Error('Using static events');
-        
-      } catch (err) {
-        console.error('Error fetching events:', err);
-        // Use fallback static events
         setUpcomingEvents([
           {
             title: "STEM Career Fair 2024",
@@ -185,16 +81,10 @@ const FeaturedNews = () => {
             description: "Collaborative learning session for families"
           }
         ]);
-      } finally {
-        setEventsLoading(false);
-      }
+      setEventsLoading(false);
     };
 
     fetchEvents();
-    // Refresh events every 30 minutes
-    const eventsInterval = setInterval(fetchEvents, 30 * 60 * 1000);
-    
-    return () => clearInterval(eventsInterval);
   }, []);
 
   const formatDate = (dateString: string) => {
@@ -314,7 +204,10 @@ const FeaturedNews = () => {
               <Card className="bg-white shadow-card">
                 <CardContent className="p-6">
                   <div className="space-y-6">
-                    {upcomingEvents.map((event, index) => (
+                    {upcomingEvents.every((e) => new Date(e.date) < new Date()) && (
+                      <p className="text-sm text-muted-foreground">New dates will be announced soon.</p>
+                    )}
+                    {upcomingEvents.filter((e) => new Date(e.date) >= new Date()).map((event, index) => (
                       <div key={index} className="border-b border-border last:border-b-0 pb-4 last:pb-0">
                         <h4 className="font-semibold text-foreground mb-2">{event.title}</h4>
                         <div className="space-y-1 text-sm text-muted-foreground">

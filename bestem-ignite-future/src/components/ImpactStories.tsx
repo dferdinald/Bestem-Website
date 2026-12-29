@@ -12,7 +12,7 @@ const ImpactStories = () => {
       title: "Building Confidence Through Robotics",
       student: "Sarah K., Age 15",
       program: "Robotics & Engineering",
-      story: "Sarah joined BeSTEM with no prior coding experience. After completing the robotics program, she and her team built a simple automatic plant watering system as their final project. She's now confident in her abilities and plans to study engineering in university. 'BeSTEM showed me that I can learn anything if I try,' she says.",
+      story: "Sarah joined BeSTEM with no prior coding experience. After completing the robotics programme, she and her team built a simple automatic plant watering system as their final project. She's now confident in her abilities and plans to study engineering in university. 'BeSTEM showed me that I can learn anything if I try,' she says.",
       impact: "Completed 3 projects, won school science fair",
       icon: Lightbulb,
       color: "primary",
@@ -42,7 +42,7 @@ const ImpactStories = () => {
       title: "Sharing the STEM Passion",
       student: "David O., Age 17",
       program: "Innovation Labs",
-      story: "After completing the Innovation Labs program, David started a small STEM club at his school where he teaches 12 younger students basic electronics and coding every Saturday. He's passionate about making STEM accessible to everyone in his community.",
+      story: "After completing the Innovation Labs programme, David started a small STEM club at his school where he teaches 12 younger students basic electronics and coding every Saturday. He's passionate about making STEM accessible to everyone in his community.",
       impact: "Teaching 12 students, running weekly club",
       icon: Users,
       color: "accent",
@@ -54,13 +54,13 @@ const ImpactStories = () => {
     {
       title: "School Partnerships",
       location: "Greater Accra",
-      description: "Partnered with 7 local schools to introduce STEM programs, providing hands-on learning opportunities to students who previously had limited access to science equipment.",
+      description: "Partnered with 7 local schools to introduce STEM programmes, providing hands-on learning opportunities to students who previously had limited access to science equipment.",
       metrics: ["7 partner schools", "150+ students reached", "Monthly workshops"]
     },
     {
       title: "Girls in STEM Initiative",
       location: "East Legon Area",
-      description: "Special weekend program encouraging girls to explore STEM subjects, with 45% of our current students being girls who have shown increased confidence in science and math.",
+      description: "Special weekend programme encouraging girls to explore STEM subjects, with 45% of our current students being girls who have shown increased confidence in science and math.",
       metrics: ["45% female students", "Weekly sessions", "Active mentorship"]
     },
     {

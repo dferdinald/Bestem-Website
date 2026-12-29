@@ -75,7 +75,7 @@ const ProgramDetails = () => {
       duration: "12 weeks+",
       classSize: "10-30 students",
       schedule: "Saturdays, 9:00 AM - 1:00 PM",
-      description: "Comprehensive robotics program covering mechanical design, electronics, programming, and AI integration.",
+      description: "Comprehensive robotics programme covering mechanical design, electronics, programming, and AI integration.",
       objectives: [
         "Master robotics programming and control",
         "Understand mechanical and electrical engineering",
@@ -193,7 +193,7 @@ const ProgramDetails = () => {
         "Investor pitch presentation",
         "Prototype development"
       ],
-      prerequisites: "Completion of any BeSTEM technical program",
+      prerequisites: "Completion of any BeSTEM technical programme",
       certification: "BeSTEM STEM Entrepreneurship Certificate"
     }
   ];
@@ -219,13 +219,13 @@ const ProgramDetails = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <Badge variant="outline" className="mb-4 text-primary border-primary">
-            Program Details
+            Programme Details
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Explore Our <span className="text-primary">Programs</span> in Detail
+            Explore Our <span className="text-primary">Programmes</span> in Detail
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Dive deep into each program to understand the curriculum, learning objectives, 
+            Dive deep into each programme to understand the curriculum, learning objectives, 
             and outcomes that will shape your STEM journey.
           </p>
         </div>
@@ -233,7 +233,7 @@ const ProgramDetails = () => {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
           {/* Program Selection */}
           <div className="lg:col-span-1">
-            <h3 className="text-xl font-bold mb-6 text-foreground">Select Program</h3>
+            <h3 className="text-xl font-bold mb-6 text-foreground">Select Programme</h3>
             <div className="space-y-3">
               {programs.map((program) => (
                 <Button
@@ -375,7 +375,7 @@ const ProgramDetails = () => {
                       className="flex-1"
                       onClick={() => setIsRegistrationOpen(true)}
                     >
-                      Enroll in {selectedProgram.title}
+                      Enrol in {selectedProgram.title}
                     </Button>
                     <Button 
                       variant="outline" 

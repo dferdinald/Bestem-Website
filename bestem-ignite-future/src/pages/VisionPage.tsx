@@ -1,23 +1,17 @@
 import Navigation from "@/components/Navigation";
-import Vision from "@/components/Vision";
+import PageHero from "@/components/PageHero";
 import Footer from "@/components/Footer";
+import Vision from "@/components/Vision";
 import CoreValues from "@/components/CoreValues";
-import StrategicGoals from "@/components/StrategicGoals";
-import CommunityImpact from "@/components/CommunityImpact";
-// import Partnerships from "@/components/Partnerships";
-import FutureRoadmap from "@/components/FutureRoadmap";
 
 const VisionPage = () => {
   return (
     <div className="min-h-screen">
       <Navigation />
-      <main className="pt-16">
+      <main>
+        <PageHero title="Where we are going" text="The vision, mission and values behind every BeSTEM class." image="/pictures/vision header.jpg" />
         <Vision />
         <CoreValues />
-        <StrategicGoals />
-        <CommunityImpact />
-        {/* <Partnerships /> */}
-        <FutureRoadmap />
       </main>
       <Footer />
     </div>

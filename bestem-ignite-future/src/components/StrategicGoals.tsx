@@ -9,22 +9,22 @@ const StrategicGoals = () => {
       target: "Reach 5,000+ students by 2027",
       description: "Make quality STEM education accessible to students across Ghana and West Africa",
       icon: Users,
-      color: "primary",
+      color: "accent",
       progress: 20,
-      milestones: ["Mobile labs in 20 communities", "Online program launch", "Scholarship fund expansion"]
+      milestones: ["Mobile labs in 20 communities", "Online programme launch", "Scholarship fund expansion"]
     },
     {
       title: "Innovation Excellence",
       target: "50+ student innovations annually",
       description: "Foster breakthrough innovations that solve real-world problems",
       icon: Rocket,
-      color: "innovation",
+      color: "accent",
       progress: 35,
-      milestones: ["Innovation incubator", "Patent support program", "Industry partnerships"]
+      milestones: ["Innovation incubator", "Patent support programme", "Industry partnerships"]
     },
     {
       title: "Global Recognition",
-      target: "Top 10 STEM programs in Africa",
+      target: "Top 10 STEM programmes in Africa",
       description: "Achieve continental recognition for educational excellence and impact",
       icon: Award,
       color: "accent",
@@ -36,7 +36,7 @@ const StrategicGoals = () => {
       target: "10 innovation hubs by 2030",
       description: "Establish state-of-the-art facilities across multiple regions",
       icon: Building,
-      color: "success",
+      color: "accent",
       progress: 15,
       milestones: ["Second campus opening", "Regional expansion", "Equipment upgrades"]
     }
@@ -81,18 +81,6 @@ const StrategicGoals = () => {
                 
                 <p className="text-white/90 mb-6 leading-relaxed">{goal.description}</p>
                 
-                <div className="mb-6">
-                  <div className="flex justify-between items-center mb-2">
-                    <span className="text-sm text-white/80">Progress</span>
-                    <span className="text-sm text-accent font-semibold">{goal.progress}%</span>
-                  </div>
-                  <div className="w-full bg-white/20 rounded-full h-2">
-                    <div 
-                      className={`bg-${goal.color} h-2 rounded-full transition-all duration-300`}
-                      style={{ width: `${goal.progress}%` }}
-                    ></div>
-                  </div>
-                </div>
                 
                 <div>
                   <h4 className="font-semibold text-white mb-3">Key Milestones:</h4>

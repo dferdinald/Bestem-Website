@@ -1,19 +1,17 @@
 import Navigation from "@/components/Navigation";
-import Gallery from "@/components/Gallery";
+import PageHero from "@/components/PageHero";
 import Footer from "@/components/Footer";
-import StudentProjects from "@/components/StudentProjects";
-import EventGallery from "@/components/EventGallery";
+import Gallery from "@/components/Gallery";
 import VideoShowcase from "@/components/VideoShowcase";
 
 const GalleryPage = () => {
   return (
     <div className="min-h-screen">
       <Navigation />
-      <main className="pt-16">
+      <main>
+        <PageHero title="BeSTEM in pictures" text="Moments from our classes, workshops and showcases." image="/pictures/gallery header.jpg" />
         <Gallery />
-        <StudentProjects />
         <VideoShowcase />
-        <EventGallery />
       </main>
       <Footer />
     </div>

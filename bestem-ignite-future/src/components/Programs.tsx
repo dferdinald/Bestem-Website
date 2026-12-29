@@ -3,14 +3,6 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { BookOpen, Lightbulb, Code, Cog, TrendingUp, Brain } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import innovationLabImage from "@/assets/innovation-lab.jpg";
-import codingStudentsImage from "@/assets/coding-students.jpg";
-import roboticsLabImage from "@/assets/robotics-lab.jpg";
-import classroomImage from "@/assets/gallery-classroom.jpg";
-import experimentsImage from "@/assets/gallery-experiments.jpg";
-import workshopImage from "@/assets/gallery-workshop.jpg";
-import codingImage from "@/assets/gallery-coding.jpg";
-import presentationImage from "@/assets/gallery-presentation.jpg";
 
 const Programs = () => {
   const navigate = useNavigate();
@@ -21,7 +13,7 @@ const Programs = () => {
       title: "STEM Foundations",
       description: "Hands-on introduction to critical STEM concepts through engaging projects",
       icon: BookOpen,
-      image: classroomImage,
+      image: "/pictures/stem foundations card.jpg",
       highlights: ["Project-Based Learning", "Critical Thinking", "Scientific Method"],
       color: "primary"
     },
@@ -30,7 +22,7 @@ const Programs = () => {
       title: "Innovation Labs",
       description: "Creative design spaces where learners solve real-world problems",
       icon: Lightbulb,
-      image: innovationLabImage,
+      image: "/pictures/innovation labs card.jpg",
       highlights: ["Problem Solving", "Design Thinking", "Prototyping"],
       color: "accent"
     },
@@ -39,7 +31,7 @@ const Programs = () => {
       title: "Coding & Tech Skills",
       description: "Future-ready training in digital literacy and software creation",
       icon: Code,
-      image: codingImage,
+      image: "/pictures/coding card.jpg",
       highlights: ["Programming Languages", "Web Development", "App Creation"],
       color: "innovation"
     },
@@ -48,25 +40,25 @@ const Programs = () => {
       title: "AI & Machine Learning",
       description: "Explore artificial intelligence and build intelligent systems",
       icon: Brain,
-      image: codingStudentsImage,
+      image: "/pictures/ai card.jpg",
       highlights: ["AI Fundamentals", "Machine Learning", "Data Science Basics"],
       color: "primary"
     },
     {
       id: "robotics-engineering",
-      title: "Engineering & Robotics",
+      title: "Robotics & Engineering",
       description: "Practical problem-solving using modern tools and technologies",
       icon: Cog,
-      image: roboticsLabImage,
+      image: "/pictures/robotics card.jpg",
       highlights: ["Robotics Design", "3D Printing", "Automation"],
       color: "success"
     },
     {
       id: "entrepreneurship",
-      title: "Entrepreneurship in STEM",
+      title: "STEM Entrepreneurship",
       description: "Nurturing creativity, leadership, and business thinking in young innovators",
       icon: TrendingUp,
-      image: presentationImage,
+      image: "/pictures/entrepreneurship card.jpg",
       highlights: ["Business Planning", "Leadership Skills", "Innovation Management"],
       color: "accent"
     }
@@ -77,13 +69,13 @@ const Programs = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <Badge variant="outline" className="mb-4 text-primary border-primary">
-            Our Programs
+            Our Programmes
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
             We Design <span className="text-primary">Experiences</span>, Not Classes
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Every program at BeSTEM is structured to inspire, challenge, and prepare learners for the future through project-driven learning.
+            Every programme at BeSTEM is structured to inspire, challenge, and prepare learners for the future through project-driven learning.
           </p>
         </div>
 
@@ -94,15 +86,15 @@ const Programs = () => {
               className="group hover:shadow-primary transition-all duration-300 hover:-translate-y-2 overflow-hidden bg-white"
             >
               <div className="relative h-48 overflow-hidden">
-                <img 
+                <img loading="lazy" 
                   src={program.image} 
                   alt={program.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-black/30"></div>
                 <div className="absolute top-4 left-4">
-                  <div className={`p-3 rounded-lg bg-${program.color}/20 border border-${program.color}/30`}>
-                    <program.icon className={`w-6 h-6 text-${program.color}`} />
+                  <div className="p-3 rounded-lg bg-white/90">
+                    <program.icon className="w-6 h-6 text-primary" />
                   </div>
                 </div>
               </div>
@@ -128,9 +120,9 @@ const Programs = () => {
                   <Button 
                     variant="outline" 
                     className="w-full group-hover:bg-primary group-hover:text-primary-foreground transition-all"
-                    onClick={() => navigate(`/programs?program=${program.id}`)}
+                    onClick={() => navigate('/contact#get-in-touch')}
                   >
-                    Learn More
+                    Ask about this
                   </Button>
                 </div>
               </CardContent>

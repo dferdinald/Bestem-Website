@@ -45,7 +45,7 @@ const NewsletterSignup = () => {
       
       toast({
         title: "Successfully Subscribed!",
-        description: "Thank you for subscribing to our newsletter. Check your email for confirmation.",
+        description: "Thank you for subscribing to our newsletter.",
       });
 
       // Reset after 3 seconds

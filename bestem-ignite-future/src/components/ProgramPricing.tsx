@@ -41,7 +41,7 @@ const ProgramPricing = () => {
       price: "₵1,500",
       duration: "12 weeks+",
       popular: false,
-      description: "Comprehensive robotics program",
+      description: "Comprehensive robotics programme",
       features: [
         "12+ weeks of robotics training",
         "Personal robotics kit included",
@@ -115,13 +115,13 @@ const ProgramPricing = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <Badge variant="outline" className="mb-4 text-primary border-primary">
-            Program Investment
+            Programme Investment
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
             Invest in Your <span className="text-primary">Future</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Quality STEM education that's accessible and affordable. Choose the program that fits your goals and budget.
+            Quality STEM education that's accessible and affordable. Choose the programme that fits your goals and budget.
           </p>
         </div>
 
@@ -165,7 +165,7 @@ const ProgramPricing = () => {
                   variant={plan.popular ? "hero" : "outline"} 
                   className="w-full"
                 >
-                  Enroll Now
+                  Enrol Now
                 </Button>
               </CardContent>
             </Card>
@@ -201,8 +201,8 @@ const ProgramPricing = () => {
         {/* Additional Info */}
         <div className="mt-12 text-center">
           <p className="text-muted-foreground mb-4">
-            All programs include materials, equipment access, and certification. 
-            Payment plans available for all programs.
+            All programmes include materials, equipment access, and certification. 
+            Payment plans available for all programmes.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="outline" onClick={generateBrochurePDF}>
