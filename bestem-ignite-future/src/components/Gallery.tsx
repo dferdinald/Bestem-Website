@@ -32,7 +32,7 @@ const Gallery = () => {
     {
       src: "/pictures/gallery 4.jpg",
       title: "In class",
-      description: "Hands up during a BeSTEM lesson"
+      description: "Pupils raise their hands during a BeSTEM lesson"
     },
     {
       src: "/pictures/gallery 5.jpg",
