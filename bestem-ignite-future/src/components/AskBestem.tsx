@@ -3,8 +3,8 @@ import { MessageCircle, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
-// The box stays hidden until the Worker's address is put here.
-const ASSISTANT_URL: string = "";
+// The Cloudflare Worker that answers. The box hides if this is empty.
+const ASSISTANT_URL: string = "https://withered-dust-5c9e.znitetech-bloomi.workers.dev";
 
 const AskBestem = () => {
   const [open, setOpen] = useState(false);
