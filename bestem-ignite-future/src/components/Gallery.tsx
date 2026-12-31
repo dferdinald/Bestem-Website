@@ -16,48 +16,48 @@ const Gallery = () => {
   const galleryImages = [
     {
       src: "/pictures/gallery 1.jpg",
-      title: "Life at BeSTEM",
-      description: "Pupils at work with their mBot robots"
+      title: "Meet the robots",
+      description: "Pupils explore mBot robots during a BeSTEM class."
     },
     {
       src: "/pictures/gallery 2.jpg",
-      title: "Project presentation",
-      description: "Pupils in lab coats and safety helmets present their lighting project"
+      title: "Smart home system",
+      description: "Controlled through Google Assistant, this project was built and presented by our young innovators."
     },
     {
       src: "/pictures/gallery 3.jpg",
       title: "Presenting on stage",
-      description: "A pupil explains the team's robot at a graduation ceremony"
+      description: "Explaining the team's robot to guests at a graduation ceremony."
     },
     {
       src: "/pictures/gallery 4.jpg",
-      title: "Classroom lesson",
-      description: "Pupils raise their hands during a BeSTEM lesson"
+      title: "Question time",
+      description: "Pupils raise their hands to answer during a BeSTEM class."
     },
     {
       src: "/pictures/gallery 5.jpg",
       title: "Arduino programming",
-      description: "Pupils work together on a laptop and an Arduino board"
+      description: "Writing code and testing it on a real board."
     },
     {
       src: "/pictures/gallery 6.jpg",
-      title: "Building a circuit",
-      description: "A pupil connects wires on a breadboard"
+      title: "Circuit builder",
+      description: "Bringing an idea to life, one wire at a time."
     },
     {
       src: "/pictures/gallery 7.jpg",
-      title: "Teamwork",
-      description: "Three pupils test their Arduino circuit"
+      title: "Team effort",
+      description: "Testing an Arduino circuit together."
     },
     {
       src: "/pictures/gallery 8.jpg",
       title: "Digital creativity",
-      description: "Exploring the creative side of everyday technology"
+      description: "Creating and sharing with everyday technology"
     },
     {
       src: "/pictures/gallery 9.jpg",
-      title: "Robot control",
-      description: "A pupil drives a robot with a wired controller"
+      title: "In the driver's seat",
+      description: "Guiding a robot with a wired controller."
     }
   ];
 
