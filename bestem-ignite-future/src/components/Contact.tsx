@@ -2,11 +2,19 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { MapPin, Mail, Phone, Facebook, Instagram, Youtube, Twitter, Linkedin } from "lucide-react";
 
+// lucide has no TikTok icon, so this draws one in the same stroke style.
+const TikTok = ({ className }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+  </svg>
+);
+
 const Contact = () => {
   const socialLinks = [
     { name: "Facebook", icon: Facebook, url: "https://facebook.com/Bestem360", handle: "Bestem360" },
     { name: "Instagram", icon: Instagram, url: "https://instagram.com/Bestem360", handle: "@Bestem360" },
     { name: "YouTube", icon: Youtube, url: "https://www.youtube.com/@BeSTEM360", handle: "Bestem360" },
+    { name: "TikTok", icon: TikTok, url: "https://www.tiktok.com/@bestem.innovation", handle: "@bestem.innovation" },
     { name: "Twitter/X", icon: Twitter, url: "https://twitter.com/Bestem360", handle: "@Bestem360" },
     { name: "LinkedIn", icon: Linkedin, url: "https://linkedin.com/company/bestem-innovation-hub", handle: "BeSTEM Innovation Hub" }
   ];
