@@ -58,9 +58,14 @@ const AskBestem = () => {
           </form>
         </section>
       )}
-      <Button onClick={() => setOpen(!open)} aria-expanded={open} className="rounded-full shadow-lg">
+      <Button
+        size="icon"
+        onClick={() => setOpen(!open)}
+        aria-expanded={open}
+        aria-label={open ? "Close chat" : "Open chat"}
+        className="h-14 w-14 rounded-full shadow-lg [&_svg]:size-6"
+      >
         {open ? <X /> : <MessageCircle />}
-        {open ? "Close" : "Ask BeSTEM"}
       </Button>
     </div>
   );
