@@ -1,4 +1,4 @@
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useRef, useState } from "react";
 import { MessageCircle, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -11,6 +11,11 @@ const AskBestem = () => {
   const [question, setQuestion] = useState("");
   const [log, setLog] = useState<{ q: string; a: string }[]>([]);
   const [busy, setBusy] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    box.current?.scrollTo(0, box.current.scrollHeight);
+  }, [log, busy, open]);
 
   if (!ASSISTANT_URL) return null;
 
@@ -24,7 +29,7 @@ const AskBestem = () => {
       const res = await fetch(ASSISTANT_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: q }),
+        body: JSON.stringify({ question: q, history: log.slice(-3) }),
       });
       a = (await res.json()).answer || a;
     } catch {
@@ -40,7 +45,7 @@ const AskBestem = () => {
       {open && (
         <section aria-label="Ask BeSTEM" className="glass-nav w-[min(22rem,calc(100vw-2rem))] rounded-2xl p-4">
           <h2 className="text-lg font-semibold text-primary">Ask BeSTEM</h2>
-          <div aria-live="polite" className="mt-3 max-h-[40vh] space-y-3 overflow-y-auto text-sm">
+          <div ref={box} aria-live="polite" className="mt-3 max-h-[40vh] space-y-3 overflow-y-auto text-sm">
             {log.map((m, i) => (
               <div key={i}>
                 <p className="ml-8 rounded-xl bg-primary px-3 py-2 text-primary-foreground">{m.q}</p>
