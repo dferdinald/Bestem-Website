@@ -17,7 +17,7 @@ const Gallery = () => {
     {
       src: "/pictures/gallery 1.jpg",
       title: "Meet the robots",
-      description: "Pupils explore mBot robots during a BeSTEM class."
+      description: "Exploring mBot robots during a BeSTEM class."
     },
     {
       src: "/pictures/gallery 2.jpg",
@@ -31,8 +31,8 @@ const Gallery = () => {
     },
     {
       src: "/pictures/gallery 4.jpg",
-      title: "Question time",
-      description: "Pupils raise their hands to answer during a BeSTEM class."
+      title: "In class",
+      description: "Hands up during a BeSTEM lesson"
     },
     {
       src: "/pictures/gallery 5.jpg",
