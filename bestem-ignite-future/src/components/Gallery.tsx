@@ -31,8 +31,8 @@ const Gallery = () => {
     },
     {
       src: "/pictures/gallery 4.jpg",
-      title: "In class",
-      description: "Pupils raise their hands during a BeSTEM lesson"
+      title: "Interactive learning",
+      description: "Active class participation during a BeSTEM lesson."
     },
     {
       src: "/pictures/gallery 5.jpg",
