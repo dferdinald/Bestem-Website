@@ -11,7 +11,7 @@ const CallToAction = () => {
         <div className="on-dark text-center band-blue p-8 md:p-12 rounded-2xl text-white">
           <h2 className="text-2xl font-bold mb-4">Bring STEM to your school or your child</h2>
           <p className="text-lg mb-6 opacity-90">
-            Every programme is project-driven, ensuring learners leave not just with knowledge — but with real skills and confidence.
+            Every programme is based on projects, so learners leave with knowledge, real skills and confidence.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 

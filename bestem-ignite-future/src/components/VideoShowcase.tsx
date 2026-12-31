@@ -94,7 +94,7 @@ const VideoShowcase = () => {
             <Button 
               variant="hero" 
               size="lg"
-              onClick={() => window.open('https://youtube.com/Bestem360', '_blank')}
+              onClick={() => window.open('https://www.youtube.com/@BeSTEM360', '_blank')}
             >
               View Our YouTube Channel
             </Button>

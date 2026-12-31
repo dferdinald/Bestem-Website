@@ -17,47 +17,47 @@ const Gallery = () => {
     {
       src: "/pictures/gallery 1.jpg",
       title: "Life at BeSTEM",
-      description: "Pupils and their mBot robots in class"
+      description: "Pupils at work with their mBot robots"
     },
     {
       src: "/pictures/gallery 2.jpg",
-      title: "Moments from class",
-      description: "Building, coding and learning together"
+      title: "Project presentation",
+      description: "Pupils in lab coats and safety helmets present their lighting project"
     },
     {
       src: "/pictures/gallery 3.jpg",
       title: "Presenting on stage",
-      description: "A pupil explains the team's robot to an audience"
+      description: "A pupil explains the team's robot at a graduation ceremony"
     },
     {
       src: "/pictures/gallery 4.jpg",
-      title: "In class",
-      description: "Hands up during a BeSTEM lesson"
+      title: "Classroom lesson",
+      description: "Pupils raise their hands during a BeSTEM lesson"
     },
     {
       src: "/pictures/gallery 5.jpg",
-      title: "Coding an Arduino",
-      description: "Pupils work together on a laptop and circuit board"
+      title: "Arduino programming",
+      description: "Pupils work together on a laptop and an Arduino board"
     },
     {
       src: "/pictures/gallery 6.jpg",
-      title: "Wiring a circuit",
+      title: "Building a circuit",
       description: "A pupil connects wires on a breadboard"
     },
     {
       src: "/pictures/gallery 7.jpg",
-      title: "Working as a team",
-      description: "Three pupils test their circuit"
+      title: "Teamwork",
+      description: "Three pupils test their Arduino circuit"
     },
     {
       src: "/pictures/gallery 8.jpg",
       title: "Digital creativity",
-      description: "Creating and sharing with everyday technology"
+      description: "Exploring the creative side of everyday technology"
     },
     {
       src: "/pictures/gallery 9.jpg",
-      title: "Driving a robot",
-      description: "A pupil steers a robot with a controller"
+      title: "Robot control",
+      description: "A pupil drives a robot with a wired controller"
     }
   ];
 

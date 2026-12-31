@@ -166,7 +166,7 @@ export const generateBrochurePDF = async () => {
   doc.text('Get Started Today!', pageWidth / 2, pageHeight - 35, { align: 'center' });
   doc.setFontSize(10);
   doc.setFont('helvetica', 'normal');
-  doc.text('Email: besteminnovationhub@gmail.com', pageWidth / 2, pageHeight - 28, { align: 'center' });
+  doc.text('Email: info@bestem.cc', pageWidth / 2, pageHeight - 28, { align: 'center' });
   doc.text('Phone: +233 53 048 6661 | +233 59 245 5824', pageWidth / 2, pageHeight - 22, { align: 'center' });
   doc.text('Location: 43 Bathur Street, East Legon, Accra', pageWidth / 2, pageHeight - 16, { align: 'center' });
   doc.setFontSize(8);

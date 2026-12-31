@@ -44,10 +44,10 @@ const Footer = () => {
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-primary-foreground/80" />
                 <a 
-                  href="mailto:besteminnovationhub@gmail.com" 
+                  href="mailto:info@bestem.cc" 
                   className="text-primary-foreground/80 hover:text-white transition-colors"
                 >
-                  besteminnovationhub@gmail.com
+                  info@bestem.cc
                 </a>
               </div>
               <div className="flex items-start space-x-3">

@@ -278,7 +278,7 @@ Submitted: ${new Date().toLocaleString()}
                     <Mail className="w-5 h-5 text-accent" />
                     <div>
                       <div className="font-semibold">Email Us</div>
-                      <div className="text-white/90">besteminnovationhub@gmail.com</div>
+                      <div className="text-white/90">info@bestem.cc</div>
                     </div>
                   </div>
                 </div>

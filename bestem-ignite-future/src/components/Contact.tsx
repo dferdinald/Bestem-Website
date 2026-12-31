@@ -6,7 +6,7 @@ const Contact = () => {
   const socialLinks = [
     { name: "Facebook", icon: Facebook, url: "https://facebook.com/Bestem360", handle: "Bestem360" },
     { name: "Instagram", icon: Instagram, url: "https://instagram.com/Bestem360", handle: "@Bestem360" },
-    { name: "YouTube", icon: Youtube, url: "https://youtube.com/Bestem360", handle: "Bestem360" },
+    { name: "YouTube", icon: Youtube, url: "https://www.youtube.com/@BeSTEM360", handle: "Bestem360" },
     { name: "Twitter/X", icon: Twitter, url: "https://twitter.com/Bestem360", handle: "@Bestem360" },
     { name: "LinkedIn", icon: Linkedin, url: "https://linkedin.com/company/bestem-innovation-hub", handle: "BeSTEM Innovation Hub" }
   ];
@@ -45,8 +45,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-foreground">Email</h4>
-                  <a href="mailto:besteminnovationhub@gmail.com" className="text-innovation hover:underline">
-                    besteminnovationhub@gmail.com
+                  <a href="mailto:info@bestem.cc" className="text-innovation hover:underline">
+                    info@bestem.cc
                   </a>
                 </div>
               </div>
