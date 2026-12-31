@@ -41,7 +41,7 @@ const AskBestem = () => {
         <section aria-label="Ask BeSTEM" className="glass-nav w-[min(22rem,calc(100vw-2rem))] rounded-2xl p-4">
           <h2 className="text-lg font-semibold text-primary">Ask BeSTEM</h2>
           <p className="mt-1 text-xs text-muted-foreground">
-            You're chatting with an AI, not a person, and it can be wrong. Don't type your name, phone number or other personal details. Your question goes to OpenAI. Problem with an answer? Email info@bestem.cc.
+            You're chatting with an AI, not a person, and it can be wrong. Don't type your name, phone number or other personal details. Your question goes to Cloudflare. Problem with an answer? Email info@bestem.cc.
           </p>
           <div aria-live="polite" className="mt-3 max-h-[40vh] space-y-3 overflow-y-auto text-sm">
             {log.map((m, i) => (
