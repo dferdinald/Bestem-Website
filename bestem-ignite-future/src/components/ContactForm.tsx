@@ -67,10 +67,10 @@ Submitted: ${new Date().toLocaleString()}
 
       // Send email using EmailJS with student registration template
       await emailjs.send(
-        'service_wk3fme4', // Service ID
-        'template_qmxcm8f', // Reusing student registration template
+        'service_4cad0wo', // Service ID
+        'template_1y4anpr', // Reusing student registration template
         templateParams,
-        'XwWuk1UfN7yO6_GJk' // Public Key
+        'm6sXbKaGBBqfhrgIn' // Public Key
       );
       
       setIsSuccess(true);

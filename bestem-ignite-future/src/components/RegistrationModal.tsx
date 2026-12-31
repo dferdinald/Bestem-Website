@@ -106,10 +106,10 @@ Child ${index + 1}:
 
       // Send email using EmailJS
       await emailjs.send(
-        'service_wk3fme4', // Service ID
-        'template_qmxcm8f', // Template ID for student registration
+        'service_4cad0wo', // Service ID
+        'template_1y4anpr', // Template ID for student registration
         templateParams,
-        'XwWuk1UfN7yO6_GJk' // Public Key
+        'm6sXbKaGBBqfhrgIn' // Public Key
       );
       
       setShowSuccess(true);
