@@ -11,6 +11,7 @@ import ContactPage from "./pages/ContactPage";
 import GalleryPage from "./pages/GalleryPage";
 import NotFound from "./pages/NotFound";
 import RouteEffects from "./components/RouteEffects";
+import AskBestem from "./components/AskBestem";
 
 const queryClient = new QueryClient();
 
@@ -31,6 +32,7 @@ const App = () => (
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
+        <AskBestem />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>
